@@ -274,7 +274,8 @@ func _refresh_select() -> void:
 	var i := _tracks[_track]
 	var t: Array = GameData.TRACKS[i]
 	var won := Save.trophy(t[1])
-	_select.league.texture = _texture(GameData.LEAGUES[i / 4][1])
+	var league_index := mini(i / 4, GameData.LEAGUES.size() - 1)
+	_select.league.texture = _texture(GameData.LEAGUES[league_index][1])
 	_select.card.texture = _texture("card_" + t[1])
 	_select.name.text = t[0]
 	var next := Save.next_sprint(t[1])

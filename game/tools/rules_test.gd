@@ -25,7 +25,7 @@ func run(t: TestRun, _folder: String) -> void:
 	t.set_physics_process(false)
 	main._test = null # the real rules, with the player's sprint
 	Save.money = 0; Save.trophies = {}; Save.awards = []; Save.best = {}; Save.open_all = false
-	check("24 tracks are available", GameData.available().size() == 24)
+	check("25 tracks are available", GameData.available().size() == 25)
 	for i in 24:
 		var lock := GameData.lock_reason(i)
 		if (i < 4) != (lock == ""):
@@ -83,4 +83,14 @@ func run(t: TestRun, _folder: String) -> void:
 		ui.open_select(i)
 		if ui._select.card.texture == null or ui._select.league.texture == null:
 			check("picture for every track", false, GameData.TRACKS[i][0])
+	Save.open_all = false
+	Save.money = 1
+	Save.formula_unlocked = false
+	check("FORMULA track starts locked", GameData.lock_reason(GameData.FORMULA_TRACK) != "")
+	ui._on_bonus_pressed()
+	check("BONUS buys FORMULA for $1", Save.formula_unlocked and Save.money == 0)
+	check("FORMULA track opens after purchase", GameData.lock_reason(GameData.FORMULA_TRACK) == "")
+	main.start_race(GameData.FORMULA_TRACK)
+	check("FORMULA track uses FORMULA truck", main.race.truck.spec.name == "Formula")
+	main.to_menu()
 	print("RESULT: %d failures" % fails)

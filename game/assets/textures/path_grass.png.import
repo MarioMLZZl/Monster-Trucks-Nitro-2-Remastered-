@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://blp8fhs1ww3u8"
-path="res://.godot/imported/path_grass.png-fb29fc1e82a3c24a92456ddbf445eba8.ctex"
+path.s3tc="res://.godot/imported/path_grass.png-fb29fc1e82a3c24a92456ddbf445eba8.s3tc.ctex"
+path.etc2="res://.godot/imported/path_grass.png-fb29fc1e82a3c24a92456ddbf445eba8.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/textures/path_grass.png"
-dest_files=["res://.godot/imported/path_grass.png-fb29fc1e82a3c24a92456ddbf445eba8.ctex"]
+dest_files=["res://.godot/imported/path_grass.png-fb29fc1e82a3c24a92456ddbf445eba8.s3tc.ctex", "res://.godot/imported/path_grass.png-fb29fc1e82a3c24a92456ddbf445eba8.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

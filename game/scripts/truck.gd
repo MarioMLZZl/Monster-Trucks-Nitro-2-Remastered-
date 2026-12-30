@@ -185,7 +185,17 @@ func _make_wheel(axle: String, at: Vector3) -> void:
 
 # ---------- model ----------
 func _build_model() -> void:
-	_model = (load(spec.model) as PackedScene).instantiate()
+	var resource := load(spec.model)
+	if resource is PackedScene:
+		_model = (resource as PackedScene).instantiate()
+	elif resource is Mesh:
+		_model = Node3D.new()
+		var mesh_instance := MeshInstance3D.new()
+		mesh_instance.mesh = resource
+		_model.add_child(mesh_instance)
+	else:
+		push_error("Unsupported truck model: %s" % spec.model)
+		return
 	add_child(_model)
 	_model.top_level = true
 	for w in wheels:

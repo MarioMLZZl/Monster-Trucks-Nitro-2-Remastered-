@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1d84873bok4q"
-path="res://.godot/imported/path_mud.png-137be3d9501277ce538a765b56e63d1f.ctex"
+path.s3tc="res://.godot/imported/path_mud.png-137be3d9501277ce538a765b56e63d1f.s3tc.ctex"
+path.etc2="res://.godot/imported/path_mud.png-137be3d9501277ce538a765b56e63d1f.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/textures/path_mud.png"
-dest_files=["res://.godot/imported/path_mud.png-137be3d9501277ce538a765b56e63d1f.ctex"]
+dest_files=["res://.godot/imported/path_mud.png-137be3d9501277ce538a765b56e63d1f.s3tc.ctex", "res://.godot/imported/path_mud.png-137be3d9501277ce538a765b56e63d1f.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
