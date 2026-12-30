@@ -94,16 +94,17 @@ const FORMULA := {
 	sounds = "EngineTruck1", nitro_sound = "NitroUseTruck1Mario",
 	mass = 0.15, angular_damp = 4.0,
 	boxes = [ # position, size
-		[Vector3(0, 0.3, 0), Vector3(4.0, 0.6, 1.2)],
+		[Vector3(0, -0.45, 0), Vector3(6.0, 0.9, 2.8)],
+		[Vector3(0, 0.0, 0), Vector3(2.6, 0.6, 1.8)],
 	],
 	wheels = { # position, mass, angular damping, spring, damper
-		Front = [Vector2(1.5, -0.6), 0.04, 0.0, 1.5, 0.08],
-		Back = [Vector2(-1.5, -0.6), 0.04, 0.0, 1.5, 0.08],
+		Front = [Vector2(2.0, -0.6), 0.04, 0.0, 1.5, 0.08],
+		Back = [Vector2(-2.0, -0.6), 0.04, 0.0, 1.5, 0.08],
 	},
 	torque = 1.5, forward = 1.5, backward = 1.0, rpm_raise = 0.3,
 	nitro_bias = 1.0, nitro_rpm = 4.0, grip = 2.0, pitch = -0.2,
-	exhaust = Vector3(-2.0, 0.2, 0.3), dirt = Vector3(-2.0, -0.8, 0.3),
-	flame = Vector3(-2.2, 0.1, 0),
+	exhaust = Vector3(-3.0, -0.2, 0.4), dirt = Vector3(-3.0, -1.5, 0.4),
+	flame = Vector3(-3.3, -0.4, 0),
 }
 
 ## Track number modulo four gives the truck.
