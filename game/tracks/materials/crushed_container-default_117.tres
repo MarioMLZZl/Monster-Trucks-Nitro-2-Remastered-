@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit.gdshader" id="1_s3xvu"]
+[ext_resource type="Texture2D" path="res://assets/textures/CrushedContainer_v2.png" id="2_x3rg7"]
+
+[resource]
+resource_name = "crushed_container-default"
+render_priority = 0
+shader = ExtResource("1_s3xvu")
+shader_parameter/albedo_tex = ExtResource("2_x3rg7")
+shader_parameter/tint = Vector4(1, 1, 1, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

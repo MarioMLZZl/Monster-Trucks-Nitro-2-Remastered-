@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/baked.gdshader" id="1_n1bgc"]
+[ext_resource type="Texture2D" path="res://assets/textures/large_car_wreck_05.png" id="2_aj0s4"]
+
+[resource]
+resource_name = "large_car_wreck_05-lambert13"
+render_priority = 0
+shader = ExtResource("1_n1bgc")
+shader_parameter/albedo_tex = ExtResource("2_aj0s4")
+shader_parameter/tint = Vector4(0.5670838, 0.5706035, 0.5707422, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)

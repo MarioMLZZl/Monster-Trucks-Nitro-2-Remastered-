@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit_cutout.gdshader" id="1_id1ly"]
+[ext_resource type="Texture2D" path="res://assets/textures/large_bridge.png" id="2_ri4r2"]
+
+[resource]
+resource_name = "large_bridge_inbetween-lambert2"
+render_priority = 0
+shader = ExtResource("1_id1ly")
+shader_parameter/albedo_tex = ExtResource("2_ri4r2")
+shader_parameter/tint = Vector4(0.5638854, 0.567387, 0.567525, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)
+shader_parameter/cutoff = 0.6321

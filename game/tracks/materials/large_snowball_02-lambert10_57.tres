@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit.gdshader" id="1_ljaxk"]
+[ext_resource type="Texture2D" path="res://assets/textures/snowball_large_02_diff.png" id="2_r0son"]
+
+[resource]
+resource_name = "large_snowball_02-lambert10"
+render_priority = 0
+shader = ExtResource("1_ljaxk")
+shader_parameter/albedo_tex = ExtResource("2_r0son")
+shader_parameter/tint = Vector4(1, 1, 1, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

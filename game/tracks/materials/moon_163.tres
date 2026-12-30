@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit_transparent.gdshader" id="1_a3m82"]
+[ext_resource type="Texture2D" path="res://assets/textures/moon.png" id="2_jd2it"]
+
+[resource]
+resource_name = "moon"
+render_priority = 0
+shader = ExtResource("1_a3m82")
+shader_parameter/albedo_tex = ExtResource("2_jd2it")
+shader_parameter/tint = Vector4(1, 1, 1, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

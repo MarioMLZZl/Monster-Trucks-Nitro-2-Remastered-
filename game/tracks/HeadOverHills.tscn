@@ -1,0 +1,3541 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/track.gd" id="1_n2c7h"]
+[ext_resource type="Shader" path="res://shaders/sky.gdshader" id="2_c2olv"]
+[ext_resource type="Texture2D" path="res://assets/textures/frontax2.png" id="3_84ga6"]
+[ext_resource type="Texture2D" path="res://assets/textures/rightax2.png" id="4_cv43h"]
+[ext_resource type="Texture2D" path="res://assets/textures/leftax2.png" id="5_4pgky"]
+[ext_resource type="Texture2D" path="res://assets/textures/topax2_flipped.png" id="6_qu3ql"]
+[ext_resource type="Script" path="res://scripts/nitro_bottle.gd" id="7_qyr6j"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Nitro_can_MT2_27_22.res" id="8_d7xbm"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/ring_28_23.res" id="9_egm44"]
+[ext_resource type="AnimationLibrary" path="res://tracks/nitro_animations.res" id="10_yup6i"]
+[ext_resource type="Script" path="res://scripts/prop.gd" id="11_6i1lr"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/barrel_optimized_38_33.res" id="12_ig665"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/large_tire_02_127_113.res" id="13_txhu4"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/large_tire_03_128_114.res" id="14_jphnh"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/large_tire_01_126_112.res" id="15_j4qcq"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/large_car_wreck_01_142_127.res" id="16_aifdl"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/medium_car_wreck_01_136_121.res" id="17_d4e37"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/medium_car_wreck_02_108_94.res" id="18_cb4fp"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/medium_car_wreck_03_36_31.res" id="19_u1tnj"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/medium_car_wreck_04_35_30.res" id="20_lq5eh"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/large_car_wreck_02_107_93.res" id="21_dblve"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/finishline_podium_47_43_42.res" id="22_ix4fb"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/truss_light_46_42.res" id="23_i47ux"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/ramp_medium_100_87.res" id="24_1dyyy"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/startline_podium__44_39_40.res" id="25_p433r"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/startline_frontledge_45_41.res" id="26_3mst4"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Large_steel_plate_1_91_77.res" id="27_bwh0i"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Large_stone_2_48_44.res" id="28_rapkr"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Large_steel_pipe_2_15_18.res" id="29_jdc4w"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Large_stone_1_49_45.res" id="30_agjo7"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/barn_01_118_101.res" id="31_7aooq"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/grassy_hill_1_30_25.res" id="32_jij1b"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/grassy_hill_4_31_26.res" id="33_rxca4"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/grassy_hill_3_32_27.res" id="34_uiqwy"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/grassy_hill_2_33_28.res" id="35_50e62"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/medium_hilltop_[Layer1]_21_137.res" id="36_rqfu4"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/medium_hilltop_peak_[Layer1]_77_137.res" id="37_uwubq"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/medium_hill_round_[Layer1]_52_137.res" id="38_lsbhx"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/medium_uphill_turn_[Layer1]_79_137.res" id="39_cngnu"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/medium_flat_171_166.res" id="40_nno04"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Billboard_medium_0_167.res" id="41_nbuma"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/summer_tree_05_opt_97_78.res" id="42_85eq7"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/summer_tree_03_opt_6_6.res" id="43_wvy2h"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/summer_bush_01_9_9.res" id="44_7qe5c"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/summer_bush_03_3_3.res" id="45_ed3y5"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Medium_stone_2_7_7.res" id="46_hq4ab"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Medium_stone_4_11_11.res" id="47_x3if8"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Medium_stone_5_8_8.res" id="48_fxhcd"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Medium_stone_3_12_12.res" id="49_iev53"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/summer_tree_01_opt_5_5.res" id="50_38ohd"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Medium_stone_1_10_10.res" id="51_covwn"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/summer_tree_04_opt_1_1.res" id="52_gjanh"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/summer_tree_02_opt_51_47.res" id="53_nt74j"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Large_stone_5_13_13.res" id="54_xoiyo"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Large_stone_4_50_46.res" id="55_0q741"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/summer_bush_02_2_2.res" id="56_lv4j8"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Standing_audience_1_4_81.res" id="57_twhv1"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Standing_audience_1_4_80.res" id="58_5c0du"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Standing_audience_1_4_15.res" id="59_03gp0"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Standing_audience_1_4_14.res" id="60_ci840"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Standing_audience_1_4_16.res" id="61_8ibnr"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Billboard_medium_0_82.res" id="62_spwlb"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Billboard_medium_0_49.res" id="63_johw5"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Billboard_medium_0_48.res" id="64_cs4xb"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Billboard_medium_0_83.res" id="65_2g1pn"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Billboard_medium_0_84.res" id="66_7frjs"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/Stadium_fence_1_106_168.res" id="67_bsmbv"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/medium_car_wreck_05_16_19.res" id="68_gjvvc"]
+[ext_resource type="ArrayMesh" path="res://tracks/meshes/bg_plane_sand_mountains_29_24.res" id="69_hj186"]
+[ext_resource type="Script" path="res://scripts/touch_trigger.gd" id="70_m8yvc"]
+[ext_resource type="Script" path="res://scripts/camera_spot.gd" id="71_j5srl"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_51po0"]
+shader = ExtResource("2_c2olv")
+shader_parameter/face_back = ExtResource("3_84ga6")
+shader_parameter/face_left = ExtResource("4_cv43h")
+shader_parameter/face_right = ExtResource("5_4pgky")
+shader_parameter/face_up = ExtResource("6_qu3ql")
+shader_parameter/tint = Vector4(0.5, 0.5, 0.5, 1)
+shader_parameter/empty_color = Vector4(0.1921569, 0.3019608, 0.4745098, 1)
+shader_parameter/face_mask = 30
+
+[sub_resource type="Sky" id="Sky_ttyna"]
+sky_material = SubResource("ShaderMaterial_51po0")
+
+[sub_resource type="Environment" id="Environment_hs0ia"]
+background_mode = 2
+sky = SubResource("Sky_ttyna")
+ambient_light_source = 2
+ambient_light_color = Color(0.8, 0.86, 1, 1)
+ambient_light_energy = 0.75
+reflected_light_source = 1
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_gl520"]
+resource_name = "object_material_metal_hollow"
+friction = 0.85
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1hjcl"]
+size = Vector3(1.2, 1.1999999, 2.0440156)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5jji4"]
+size = Vector3(1.2, 1.1999999, 2.0440156)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_242qc"]
+size = Vector3(1.2000006, 1.1999995, 2.0440156)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b0grw"]
+size = Vector3(1.4075629, 1.4799999, 2.0440156)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ut8vn"]
+size = Vector3(1.407563, 1.48, 2.044016)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fa64r"]
+size = Vector3(1.407563, 1.4799999, 2.044016)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ggcik"]
+size = Vector3(1.4075629, 1.4799999, 2.0440156)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vrqeb"]
+size = Vector3(1.4075629, 1.4799999, 2.044016)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pfkal"]
+size = Vector3(1.407563, 1.48, 2.0440161)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u3r87"]
+size = Vector3(1.2, 1.2, 2.044016)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_empgh"]
+size = Vector3(1.1999999, 1.2000006, 2.0440168)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_85v2l"]
+size = Vector3(1.1999999, 1.2000006, 2.0440168)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2rlhf"]
+size = Vector3(1.1999999, 1.2000012, 2.0440178)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q03bl"]
+size = Vector3(1.1999999, 1.2000006, 2.0440166)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_n0vv6"]
+resource_name = "object_material_rubber"
+friction = 0.96
+bounce = 0.75
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tiido"]
+size = Vector3(1.5, 0.7145641, 1.55)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rhnym"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7w8y2"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xn7j3"]
+size = Vector3(1.6, 0.6292885, 1.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b42u7"]
+size = Vector3(1.5, 0.7145641, 1.55)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_aaxid"]
+resource_name = "object_material_metal_carwreck"
+friction = 0.85
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_si7p1"]
+size = Vector3(2.397038, 3.2185526, 5.1332316)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_khw4h"]
+size = Vector3(2.39704, 2.0740318, 1.4677988)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sj5a1"]
+size = Vector3(2.397041, 1.7330867, 1.4677998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ki3ap"]
+size = Vector3(1.692648, 0.8, 4.996025)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wwc5h"]
+size = Vector3(1.7108393, 0.7, 4.8543963)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_21lmj"]
+size = Vector3(1.987977, 1, 5.074992)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qeank"]
+size = Vector3(2.009316, 0.8, 5.466034)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_si10k"]
+size = Vector3(2.531141, 0.9936779, 5.7232604)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y7lw8"]
+size = Vector3(2.531144, 2.814678, 2.312831)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wf2n1"]
+size = Vector3(1.1999995, 1.2000012, 2.0440178)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8c4qo"]
+size = Vector3(1.1999999, 1.2000023, 2.044019)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lowys"]
+size = Vector3(1.1999995, 1.2000016, 2.0440187)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_7yr0w"]
+resource_name = "object_material_metal_huge"
+friction = 0.85
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_py12a"]
+size = Vector3(5.6357136, 1.2079211, 13.806643)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tonfq"]
+size = Vector3(5.6357136, 1.207921, 13.8066435)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_udemg"]
+size = Vector3(5.6357136, 1.2079211, 13.806643)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_qtmod"]
+resource_name = "object_material_concrete"
+friction = 0.85
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qri1w"]
+size = Vector3(9.337579, 7.824018, 1.694733)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4sxlq"]
+size = Vector3(1.8806547, 7.0080767, 0.38895416)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nehci"]
+size = Vector3(3.747046, 10.40499, 10.35268)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_o4obe"]
+resource_name = "object_material_metal_thin"
+friction = 0.85
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4v7xd"]
+size = Vector3(7.9999995, 0.20999998, 4.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dvgxh"]
+size = Vector3(8, 0.20999998, 4.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g8xga"]
+size = Vector3(8, 0.21000001, 4.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pq047"]
+size = Vector3(8, 0.21000001, 4.2)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_j6vfe"]
+friction = 0.6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pmlk8"]
+size = Vector3(2.371823, 1.40125, 7.00068)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s25ut"]
+size = Vector3(1.710072, 1.710072, 0.9432259)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pu10n"]
+size = Vector3(2.1140761, 2.1140761, 1.1660628)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ij6bj"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_48ucv"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lj8ld"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gsqdn"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_estrg"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ml5vh"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_grkeh"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1qwgc"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w6ovb"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0df48"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p3x0t"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dqtli"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_36jb6"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u4tur"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sf5hm"]
+size = Vector3(1.85, 0.9524688, 1.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oebnr"]
+size = Vector3(61.686447, 107.22852, 4.973439)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_av8d1"]
+size = Vector3(61.686428, 107.228485, 4.973438)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qqq05"]
+size = Vector3(61.686428, 107.228485, 4.973438)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_voyjc"]
+size = Vector3(61.686428, 107.228485, 4.9734383)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8iuax"]
+size = Vector3(61.686447, 107.22852, 4.9734383)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rjoqo"]
+size = Vector3(61.686474, 107.22862, 4.97344)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_npu2h"]
+size = Vector3(61.686466, 107.22861, 4.97344)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5br5u"]
+size = Vector3(8.829558, 2.5116, 7.70952)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_djqi3"]
+size = Vector3(8.123275, 2.386711, 7.1430254)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_expqd"]
+radius = 1.54795
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_m0c1v"]
+radius = 0.897811
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_6fs1l"]
+radius = 0.80803
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_qfynk"]
+radius = 1.54795
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_4dcvq"]
+radius = 0.897811
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_fcrsl"]
+radius = 0.80803
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_qci1l"]
+radius = 4.3807006
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_yplv2"]
+radius = 2.540806
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_lvm16"]
+radius = 2.286726
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_mi802"]
+radius = 4.3807015
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_pw0r7"]
+radius = 2.5408072
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_i4fmt"]
+radius = 2.2867267
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_yjkm0"]
+radius = 5.084417
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_su37v"]
+radius = 2.9489617
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_t27bn"]
+radius = 2.6540658
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_wxajp"]
+radius = 4.8878765
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_ek3xp"]
+radius = 2.8349683
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_0h1p1"]
+radius = 2.551472
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_j8lxr"]
+radius = 6.4251347
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_3w1qj"]
+radius = 3.726578
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_3ykfc"]
+radius = 3.3539207
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_u5gjq"]
+radius = 0.855036
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_3qwio"]
+radius = 1.0570381
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_j35t4"]
+data = PackedVector3Array(98.97, -24.24, -12.389999, 98.97, -24.24, 12.959999, 95.88, -20.13, -12.12, 98.97, -24.24, 12.959999, 95.88, -20.16, 12.719999, 95.88, -20.13, -12.12, 95.88, -20.13, -12.12, 95.88, -20.16, 12.719999, 89.55, -12, -11.61, 95.88, -20.16, 12.719999, 89.52, -12.09, 12.2699995, 89.55, -12, -11.61, 89.55, -12, -11.61, 89.52, -12.09, 12.2699995, 84.36, -6.1800003, -11.309999, 89.52, -12.09, 12.2699995, 84.299995, -6.2999997, 12, 84.36, -6.1800003, -11.309999, 84.36, -6.1800003, -11.309999, 84.299995, -6.2999997, 12, 78.63, -2.76, -11.28, 84.299995, -6.2999997, 12, 78.6, -2.8799999, 11.969999, 78.63, -2.76, -11.28, 78.63, -2.76, -11.28, 78.6, -2.8799999, 11.969999, 70.53, 1.11, -11.28, 78.6, -2.8799999, 11.969999, 70.5, 0.99, 11.94, 70.53, 1.11, -11.28, 70.53, 1.11, -11.28, 70.5, 0.99, 11.94, 64.229996, 3.48, -11.28, 70.5, 0.99, 11.94, 64.229996, 3.33, 11.94, 64.229996, 3.48, -11.28, 64.229996, 3.48, -11.28, 64.229996, 3.33, 11.94, 57.81, 4.11, -11.28, 64.229996, 3.33, 11.94, 57.81, 3.96, 11.94, 57.81, 4.11, -11.28, 57.81, 4.11, -11.28, 57.81, 3.96, 11.94, 49.32, 4.11, -11.28, 57.81, 3.96, 11.94, 49.32, 3.96, 11.94, 49.32, 4.11, -11.28, 49.32, 4.11, -11.28, 49.32, 3.96, 11.94, 42.869995, 3.48, -11.28, 49.32, 3.96, 11.94, 42.899998, 3.33, 11.94, 42.869995, 3.48, -11.28, 42.869995, 3.48, -11.28, 42.899998, 3.33, 11.94, 36.48, 1.17, -11.28, 42.899998, 3.33, 11.94, 36.51, 1.02, 11.94, 36.48, 1.17, -11.28, 36.48, 1.17, -11.28, 36.51, 1.02, 11.94, 28.23, -2.6999998, -11.28, 36.51, 1.02, 11.94, 28.289999, -2.82, 11.94, 28.23, -2.6999998, -11.28, 28.23, -2.6999998, -11.28, 28.289999, -2.82, 11.94, 22.349998, -6.2400002, -11.28, 28.289999, -2.82, 11.94, 22.41, -6.3599997, 11.94, 22.349998, -6.2400002, -11.28, 22.349998, -6.2400002, -11.28, 22.41, -6.3599997, 11.94, 17.67, -11.4, -11.19, 22.41, -6.3599997, 11.94, 17.73, -11.5199995, 11.849999, 17.67, -11.4, -11.19, 17.67, -11.4, -11.19, 17.73, -11.5199995, 11.849999, 11.969999, -18.84, -11.07, 17.73, -11.5199995, 11.849999, 12.059999, -18.929998, 11.73, 11.969999, -18.84, -11.07, 11.969999, -18.84, -11.07, 12.059999, -18.929998, 11.73, 7.8299994, -24.57, -11.1, 12.059999, -18.929998, 11.73, 7.92, -24.63, 11.79, 7.8299994, -24.57, -11.1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_8bnq5"]
+data = PackedVector3Array(101.88335, -1.5566044, -14.16, 101.88335, -1.5566044, 14.879999, 97.941154, 1.8192139, -13.86, 101.88335, -1.5566044, 14.879999, 97.91861, 1.7832775, 14.61, 97.941154, 1.8192139, -13.86, 97.941154, 1.8192139, -13.86, 97.91861, 1.7832775, 14.61, 89.760124, 8.6568575, -13.289999, 97.91861, 1.7832775, 14.61, 89.750946, 8.562432, 14.07, 89.760124, 8.6568575, -13.289999, 89.760124, 8.6568575, -13.289999, 89.750946, 8.562432, 14.07, 82.88291, 14.100164, -12.959999, 89.750946, 8.562432, 14.07, 82.85119, 13.969805, 13.7699995, 82.88291, 14.100164, -12.959999, 82.88291, 14.100164, -12.959999, 82.85119, 13.969805, 13.7699995, 74.74819, 19.255768, -12.9, 82.85119, 13.969805, 13.7699995, 74.745705, 19.1321, 13.71, 74.74819, 19.255768, -12.9, 74.74819, 19.255768, -12.9, 74.745705, 19.1321, 13.71, 63.45215, 25.71926, -12.9, 74.745705, 19.1321, 13.71, 63.44966, 25.595592, 13.71, 63.45215, 25.71926, -12.9, 63.45215, 25.71926, -12.9, 63.44966, 25.595592, 13.71, 55.34786, 29.127645, -12.9, 63.44966, 25.595592, 13.71, 55.381313, 28.981422, 13.71, 55.34786, 29.127645, -12.9, 55.34786, 29.127645, -12.9, 55.381313, 28.981422, 13.71, 49.650394, 26.993202, -12.9, 55.381313, 28.981422, 13.71, 49.68385, 26.846981, 13.71, 49.650394, 26.993202, -12.9, 49.650394, 26.993202, -12.9, 49.68385, 26.846981, 13.71, 43.06611, 22.009203, -12.9, 49.68385, 26.846981, 13.71, 43.09956, 21.862982, 13.71, 43.06611, 22.009203, -12.9, 43.06611, 22.009203, -12.9, 43.09956, 21.862982, 13.71, 38.304153, 17.534458, -12.9, 43.09956, 21.862982, 13.71, 38.330914, 17.41748, 13.71, 38.304153, 17.534458, -12.9, 38.304153, 17.534458, -12.9, 38.330914, 17.41748, 13.71, 33.50475, 12.281767, -12.9, 38.330914, 17.41748, 13.71, 33.567448, 12.142235, 13.71, 33.50475, 12.281767, -12.9, 33.50475, 12.281767, -12.9, 33.567448, 12.142235, 13.71, 27.318682, 5.019188, -12.9, 33.567448, 12.142235, 13.71, 27.374687, 4.9089007, 13.71, 27.318682, 5.019188, -12.9, 27.318682, 5.019188, -12.9, 27.374687, 4.9089007, 13.71, 22.93216, -0.6929941, -12.9, 27.374687, 4.9089007, 13.71, 23.0241, -0.8258357, 13.71, 22.93216, -0.6929941, -12.9, 22.93216, -0.6929941, -12.9, 23.0241, -0.8258357, 13.71, 19.68218, -7.0684032, -12.78, 23.0241, -0.8258357, 13.71, 19.796675, -7.165309, 13.59, 19.68218, -7.0684032, -12.78, 19.68218, -7.0684032, -12.78, 19.796675, -7.165309, 13.59, 15.863619, -15.666606, -12.66, 19.796675, -7.165309, 13.59, 15.971424, -15.73427, 13.47, 15.863619, -15.666606, -12.66, 15.863619, -15.666606, -12.66, 15.971424, -15.73427, 13.47, 13.112522, -22.204857, -12.719999, 15.971424, -15.73427, 13.47, 13.213636, -22.24327, 13.53, 13.112522, -22.204857, -12.719999)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_jal2o"]
+data = PackedVector3Array(107.13, 4.5, -16.65, 107.13, 4.5, 14.94, 102.38999, 4.5299997, -16.32, 107.13, 4.5, 14.94, 102.38999, 4.5, 14.639999, 102.38999, 4.5299997, -16.32, 102.38999, 4.5299997, -16.32, 102.38999, 4.5, 14.639999, 92.84999, 4.89, -15.69, 102.38999, 4.5, 14.639999, 92.84999, 4.7999997, 14.07, 92.84999, 4.89, -15.69, 92.84999, 4.89, -15.69, 92.84999, 4.7999997, 14.07, 85.53, 5.97, -15.329999, 92.84999, 4.7999997, 14.07, 85.53, 5.8199997, 13.71, 85.53, 5.97, -15.329999, 85.53, 5.97, -15.329999, 85.53, 5.8199997, 13.71, 79.2, 9.78, -15.2699995, 85.53, 5.8199997, 13.71, 79.2, 9.57, 13.679999, 79.2, 9.78, -15.2699995, 79.2, 9.78, -15.2699995, 79.2, 9.57, 13.679999, 70.74, 15.419999, -15.2699995, 79.2, 9.57, 13.679999, 70.74, 15.18, 13.679999, 70.74, 15.419999, -15.2699995, 70.74, 15.419999, -15.2699995, 70.74, 15.18, 13.679999, 64.29, 19.050001, -15.24, 70.74, 15.18, 13.679999, 64.29, 18.75, 13.679999, 64.29, 19.050001, -15.24, 64.29, 19.050001, -15.24, 64.29, 18.75, 13.679999, 57.81, 19.41, -15.24, 64.29, 18.75, 13.679999, 57.81, 19.109999, 13.679999, 57.81, 19.41, -15.24, 57.81, 19.41, -15.24, 57.81, 19.109999, 13.679999, 49.32, 18.42, -15.24, 57.81, 19.109999, 13.679999, 49.32, 18.15, 13.679999, 49.32, 18.42, -15.24, 49.32, 18.42, -15.24, 49.32, 18.15, 13.679999, 42.869995, 16.89, -15.24, 49.32, 18.15, 13.679999, 42.869995, 16.619999, 13.679999, 42.869995, 16.89, -15.24, 42.869995, 16.89, -15.24, 42.869995, 16.619999, 13.679999, 36.39, 13.59, -15.24, 42.869995, 16.619999, 13.679999, 36.39, 13.32, 13.679999, 36.39, 13.59, -15.24, 36.39, 13.59, -15.24, 36.39, 13.32, 13.679999, 27.899998, 8.82, -15.24, 36.39, 13.32, 13.679999, 27.899998, 8.61, 13.679999, 27.899998, 8.82, -15.24, 27.899998, 8.82, -15.24, 27.899998, 8.61, 13.679999, 21.42, 5.7, -15.24, 27.899998, 8.61, 13.679999, 21.42, 5.52, 13.679999, 21.42, 5.7, -15.24, 21.42, 5.7, -15.24, 21.42, 5.52, 13.679999, 14.94, 4.7999997, -15.15, 21.42, 5.52, 13.679999, 14.94, 4.65, 13.559999, 14.94, 4.7999997, -15.15, 14.94, 4.7999997, -15.15, 14.94, 4.65, 13.559999, 6.4199996, 4.47, -14.999999, 14.94, 4.65, 13.559999, 6.4199996, 4.35, 13.379999, 6.4199996, 4.47, -14.999999, 6.4199996, 4.47, -14.999999, 6.4199996, 4.35, 13.379999, 0, 4.41, -15.06, 6.4199996, 4.35, 13.379999, 0, 4.29, 13.47, 0, 4.41, -15.06)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4f754"]
+data = PackedVector3Array(100.11, 28.23, -16.14, 100.11, 28.23, 14.13, 96.149994, 25.86, -15.84, 100.11, 28.23, 14.13, 96.149994, 25.83, 13.86, 96.149994, 25.86, -15.84, 96.149994, 25.86, -15.84, 96.149994, 25.83, 13.86, 88.10999, 21.179998, -15.24, 96.149994, 25.83, 13.86, 88.14, 21.09, 13.289999, 88.10999, 21.179998, -15.24, 88.10999, 21.179998, -15.24, 88.14, 21.09, 13.289999, 81.9, 17.73, -14.879999, 88.14, 21.09, 13.289999, 81.93, 17.58, 12.959999, 81.9, 17.73, -14.879999, 81.9, 17.73, -14.879999, 81.93, 17.58, 12.959999, 76.29, 15.2699995, -14.82, 81.93, 17.58, 12.959999, 76.35, 15.15, 12.93, 76.29, 15.2699995, -14.82, 76.29, 15.2699995, -14.82, 76.35, 15.15, 12.93, 68.729996, 12.2699995, -14.82, 76.35, 15.15, 12.93, 68.759995, 12.15, 12.93, 68.729996, 12.2699995, -14.82, 68.729996, 12.2699995, -14.82, 68.759995, 12.15, 12.93, 62.88, 10.2, -14.82, 68.759995, 12.15, 12.93, 62.909996, 10.08, 12.93, 62.88, 10.2, -14.82, 62.88, 10.2, -14.82, 62.909996, 10.08, 12.93, 56.79, 8.79, -14.82, 62.909996, 10.08, 12.93, 56.79, 8.639999, 12.93, 56.79, 8.79, -14.82, 56.79, 8.79, -14.82, 56.79, 8.639999, 12.93, 48.659996, 7.2000003, -14.82, 56.79, 8.639999, 12.93, 48.659996, 7.0499997, 12.93, 48.659996, 7.2000003, -14.82, 48.659996, 7.2000003, -14.82, 48.659996, 7.0499997, 12.93, 42.449997, 6.1499996, -14.82, 48.659996, 7.0499997, 12.93, 42.449997, 6, 12.93, 42.449997, 6.1499996, -14.82, 42.449997, 6.1499996, -14.82, 42.449997, 6, 12.93, 36.12, 5.55, -14.82, 42.449997, 6, 12.93, 36.12, 5.3999996, 12.93, 36.12, 5.55, -14.82, 36.12, 5.55, -14.82, 36.12, 5.3999996, 12.93, 27.779999, 4.92, -14.82, 36.12, 5.3999996, 12.93, 27.779999, 4.7699995, 12.93, 27.779999, 4.92, -14.82, 27.779999, 4.92, -14.82, 27.779999, 4.7699995, 12.93, 21.39, 4.56, -14.82, 27.779999, 4.7699995, 12.93, 21.39, 4.41, 12.93, 21.39, 4.56, -14.82, 21.39, 4.56, -14.82, 21.39, 4.41, 12.93, 14.94, 4.47, -14.7, 21.39, 4.41, 12.93, 14.94, 4.3199997, 12.81, 14.94, 4.47, -14.7, 14.94, 4.47, -14.7, 14.94, 4.3199997, 12.81, 6.4199996, 4.41, -14.549999, 14.94, 4.3199997, 12.81, 6.4199996, 4.29, 12.66, 6.4199996, 4.41, -14.549999, 6.4199996, 4.41, -14.549999, 6.4199996, 4.29, 12.66, 0, 4.41, -14.61, 6.4199996, 4.29, 12.66, 0, 4.29, 12.719999, 0, 4.41, -14.61)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4mhfq"]
+data = PackedVector3Array(-99.102486, 31.243097, 16.793217, -99.22745, 31.47896, -13.475605, -95.22046, 28.75193, 16.457767, -99.22745, 31.47896, -13.475605, -95.34402, 28.95337, -13.241307, -95.22046, 28.75193, 16.457767, -95.22046, 28.75193, 16.457767, -95.34402, 28.95337, -13.241307, -87.33459, 23.825788, 15.786802, -95.34402, 28.95337, -13.241307, -87.48519, 23.959087, -12.742645, -87.33459, 23.825788, 15.786802, -87.33459, 23.825788, 15.786802, -87.48519, 23.959087, -12.742645, -81.23802, 20.184782, 15.373247, -87.48519, 23.959087, -12.742645, -81.387665, 20.252733, -12.466687, -81.23802, 20.184782, 15.373247, -81.23802, 20.184782, 15.373247, -81.387665, 20.252733, -12.466687, -75.70868, 17.549814, 15.269885, -81.387665, 20.252733, -12.466687, -75.88699, 17.647995, -12.479693, -75.70868, 17.549814, 15.269885, -75.70868, 17.549814, 15.269885, -75.88699, 17.647995, -12.479693, -68.24711, 14.313235, 15.2138605, -75.88699, 17.647995, -12.479693, -68.39543, 14.410471, -12.535849, -68.24711, 14.313235, 15.2138605, -68.24711, 14.313235, 15.2138605, -68.39543, 14.410471, -12.535849, -62.465347, 12.060035, 15.172434, -68.39543, 14.410471, -12.535849, -62.61367, 12.1572695, -12.577276, -62.465347, 12.060035, 15.172434, -62.465347, 12.060035, 15.172434, -62.61367, 12.1572695, -12.577276, -56.422897, 10.458927, 15.135012, -62.61367, 12.1572695, -12.577276, -56.542187, 10.525232, -12.615059, -56.422897, 10.458927, 15.135012, -56.422897, 10.458927, 15.135012, -56.542187, 10.525232, -12.615059, -48.347145, 8.613648, 15.087293, -56.542187, 10.525232, -12.615059, -48.466434, 8.679954, -12.662777, -48.347145, 8.613648, 15.087293, -48.347145, 8.613648, 15.087293, -48.466434, 8.679954, -12.662777, -42.1734, 7.3685694, 15.052102, -48.466434, 8.679954, -12.662777, -42.29269, 7.4348755, -12.697968, -42.1734, 7.3685694, 15.052102, -42.1734, 7.3685694, 15.052102, -42.29269, 7.4348755, -12.697968, -35.865524, 6.569474, 15.0198345, -42.29269, 7.4348755, -12.697968, -35.984814, 6.63578, -12.730235, -35.865524, 6.569474, 15.0198345, -35.865524, 6.569474, 15.0198345, -35.984814, 6.63578, -12.730235, -27.54961, 5.6770744, 14.97855, -35.984814, 6.63578, -12.730235, -27.6689, 5.74338, -12.771521, -27.54961, 5.6770744, 14.97855, -27.54961, 5.6770744, 14.97855, -27.6689, 5.74338, -12.771521, -21.174198, 5.1159625, 14.947857, -27.6689, 5.74338, -12.771521, -21.293486, 5.182268, -12.802214, -21.174198, 5.1159625, 14.947857, -21.174198, 5.1159625, 14.947857, -21.293486, 5.182268, -12.802214, -14.730793, 4.823753, 14.798974, -21.293486, 5.182268, -12.802214, -14.849091, 4.888189, -12.711105, -14.730793, 4.823753, 14.798974, -14.730793, 4.823753, 14.798974, -14.849091, 4.888189, -12.711105, -6.217615, 4.4965506, 14.611272, -14.849091, 4.888189, -12.711105, -6.3337283, 4.5886335, -12.598588, -6.217615, 4.4965506, 14.611272, -6.217615, 4.4965506, 14.611272, -6.3337283, 4.5886335, -12.598588, 0.19938444, 4.2938366, 14.643203, -6.3337283, 4.5886335, -12.598588, 0.082775995, 4.3868546, -12.686652, 0.19938444, 4.2938366, 14.643203)
+
+[node name="HeadOverHills" type="Node3D" unique_id=1757626930]
+script = ExtResource("1_n2c7h")
+sun_color = Color(1, 1, 0.7992701, 1)
+ambient = Color(0.2153285, 0.2153285, 0.2153285, 1)
+lowest_y = 263.60565
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=70795219]
+transform = Transform3D(-0.97153556, -0.13396984, 0.19537354, 0.23636064, -0.49288327, 0.8373767, -0.01588689, 0.8597198, 0.5105188, 0, 0, 0)
+light_color = Color(1, 1, 0.879562, 1)
+light_energy = 1.21875
+shadow_enabled = true
+shadow_bias = 0.06
+shadow_normal_bias = 1.2
+directional_shadow_mode = 0
+directional_shadow_max_distance = 75.0
+
+[node name="Environment" type="WorldEnvironment" parent="." unique_id=200000984]
+environment = SubResource("Environment_hs0ia")
+
+[node name="Start" type="Marker3D" parent="." unique_id=2040202185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1892.2993, 296.06866, 165.26686)
+
+[node name="Finish" type="Marker3D" parent="." unique_id=658959244]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1074.6284, 288.5331, 160.65143)
+
+[node name="Nitro" type="Node3D" parent="." unique_id=1164287134]
+
+[node name="NitroBottle" type="Node3D" parent="Nitro" unique_id=245695780]
+transform = Transform3D(2, 0, 0, 0, 0, 2, 0, -2, 0, -1862.468, 294.9689, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle" unique_id=1962101017]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle/Nitro_can_MT2_glow" unique_id=618349005]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=385467947]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle/Nitro_can_MT2_glow" unique_id=867098101]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle/Nitro_can_MT2_glow/ring" unique_id=2090290948]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle" unique_id=1711061137]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle2" type="Node3D" parent="Nitro" unique_id=1260983803]
+transform = Transform3D(2, 0, 0, 0, 0, 2, 0, -2, 0, -1827.772, 294.9689, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle2" unique_id=1982170710]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle2/Nitro_can_MT2_glow" unique_id=1795384771]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle2/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=127521031]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle2/Nitro_can_MT2_glow" unique_id=1937461928]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle2/Nitro_can_MT2_glow/ring" unique_id=1811510835]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle2" unique_id=1949993729]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle3" type="Node3D" parent="Nitro" unique_id=2007239476]
+transform = Transform3D(2, 0, 0, 0, 0, 2, 0, -2, 0, -1738.877, 294.722, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle3" unique_id=380282421]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle3/Nitro_can_MT2_glow" unique_id=574878153]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle3/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=2056555032]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle3/Nitro_can_MT2_glow" unique_id=574721241]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle3/Nitro_can_MT2_glow/ring" unique_id=424578226]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle3" unique_id=1148602375]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle4" type="Node3D" parent="Nitro" unique_id=652378817]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000001, 0, -2.000001, 0, -1543.183, 328.3111, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle4" unique_id=1061619115]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle4/Nitro_can_MT2_glow" unique_id=1980548691]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle4/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=1166456181]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle4/Nitro_can_MT2_glow" unique_id=1521769365]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle4/Nitro_can_MT2_glow/ring" unique_id=1205412019]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle4" unique_id=217890259]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle5" type="Node3D" parent="Nitro" unique_id=1519330892]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000001, 0, -2.000001, 0, -1741.019, 294.722, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle5" unique_id=1800308655]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle5/Nitro_can_MT2_glow" unique_id=258093256]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle5/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=757185717]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle5/Nitro_can_MT2_glow" unique_id=413687709]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle5/Nitro_can_MT2_glow/ring" unique_id=1971241066]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle5" unique_id=1339292058]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle6" type="Node3D" parent="Nitro" unique_id=1243321532]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000001, 0, -2.000001, 0, -1683.839, 294.722, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle6" unique_id=589500049]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle6/Nitro_can_MT2_glow" unique_id=2102422416]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle6/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=969910871]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle6/Nitro_can_MT2_glow" unique_id=1257235048]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle6/Nitro_can_MT2_glow/ring" unique_id=1474207043]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle6" unique_id=764080829]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle7" type="Node3D" parent="Nitro" unique_id=236531438]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000001, 0, -2.000001, 0, -1658.216, 309.8148, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle7" unique_id=567064686]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle7/Nitro_can_MT2_glow" unique_id=1284963224]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle7/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=636544614]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle7/Nitro_can_MT2_glow" unique_id=1281769358]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle7/Nitro_can_MT2_glow/ring" unique_id=1369110330]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle7" unique_id=1141762260]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle8" type="Node3D" parent="Nitro" unique_id=551397180]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000002, 0, -2.000002, 0, -1654.911, 312.1195, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle8" unique_id=1315128063]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle8/Nitro_can_MT2_glow" unique_id=408260989]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle8/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=1906237663]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle8/Nitro_can_MT2_glow" unique_id=880870773]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle8/Nitro_can_MT2_glow/ring" unique_id=523736895]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle8" unique_id=1081483085]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle9" type="Node3D" parent="Nitro" unique_id=967608701]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000002, 0, -2.000002, 0, -1761.25, 294.722, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle9" unique_id=116015720]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle9/Nitro_can_MT2_glow" unique_id=1032849320]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle9/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=747316403]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle9/Nitro_can_MT2_glow" unique_id=1536908782]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle9/Nitro_can_MT2_glow/ring" unique_id=2036592807]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle9" unique_id=1521319792]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle10" type="Node3D" parent="Nitro" unique_id=505335465]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000002, 0, -2.000002, 0, -1740.82, 305.0361, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle10" unique_id=1122767369]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle10/Nitro_can_MT2_glow" unique_id=509886980]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle10/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=1223672698]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle10/Nitro_can_MT2_glow" unique_id=1636172019]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle10/Nitro_can_MT2_glow/ring" unique_id=822220067]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle10" unique_id=1333060937]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle11" type="Node3D" parent="Nitro" unique_id=931894971]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000001, 0, -2.000001, 0, -1737.287, 294.722, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle11" unique_id=1252008542]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle11/Nitro_can_MT2_glow" unique_id=1525834334]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle11/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=1106815621]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle11/Nitro_can_MT2_glow" unique_id=1350243657]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle11/Nitro_can_MT2_glow/ring" unique_id=1291930315]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle11" unique_id=1641385257]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle12" type="Node3D" parent="Nitro" unique_id=311555512]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000002, 0, -2.000002, 0, -1582.32, 329.7778, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle12" unique_id=446064578]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle12/Nitro_can_MT2_glow" unique_id=661545551]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle12/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=1570632012]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle12/Nitro_can_MT2_glow" unique_id=1748802141]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle12/Nitro_can_MT2_glow/ring" unique_id=607595259]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle12" unique_id=1373539549]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle13" type="Node3D" parent="Nitro" unique_id=1757272593]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000003, 0, -2.000003, 0, -1586.315, 329.8423, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle13" unique_id=885290557]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle13/Nitro_can_MT2_glow" unique_id=1287610882]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle13/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=226055197]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle13/Nitro_can_MT2_glow" unique_id=2036757949]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle13/Nitro_can_MT2_glow/ring" unique_id=1947277892]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle13" unique_id=988099963]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle14" type="Node3D" parent="Nitro" unique_id=2108510713]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000001, 0, -2.000001, 0, -1467.374, 328.6628, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle14" unique_id=546503370]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle14" unique_id=1590106527]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle15" type="Node3D" parent="Nitro" unique_id=573043487]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000001, 0, -2.000001, 0, -1449.2834, 333.73148, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle15" unique_id=129981287]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle15/Nitro_can_MT2_glow" unique_id=270756448]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle15/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=438464279]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle15/Nitro_can_MT2_glow" unique_id=1663318242]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle15/Nitro_can_MT2_glow/ring" unique_id=1415395477]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle15" unique_id=1247058964]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle16" type="Node3D" parent="Nitro" unique_id=252219512]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000005, 0, -2.000005, 0, -1408.7943, 360.478, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle16" unique_id=2020845313]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle16/Nitro_can_MT2_glow" unique_id=1210598157]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle16/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=1970263979]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle16/Nitro_can_MT2_glow" unique_id=1420201389]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle16/Nitro_can_MT2_glow/ring" unique_id=1992940391]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle16" unique_id=609164230]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle17" type="Node3D" parent="Nitro" unique_id=58857758]
+transform = Transform3D(2, 0, 0, 0, 0, 2.0000029, 0, -2.0000029, 0, -1498.6702, 316.93265, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle17" unique_id=630581809]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle17/Nitro_can_MT2_glow" unique_id=389440935]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle17/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=1657357016]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle17/Nitro_can_MT2_glow" unique_id=202273959]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle17/Nitro_can_MT2_glow/ring" unique_id=9311215]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle17" unique_id=1455215813]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle18" type="Node3D" parent="Nitro" unique_id=1773275955]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000005, 0, -2.000005, 0, -1484.2852, 319.75595, 164.6394)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle18" unique_id=142217523]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle18/Nitro_can_MT2_glow" unique_id=1244811791]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle18/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=475740395]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle18/Nitro_can_MT2_glow" unique_id=1273454471]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle18/Nitro_can_MT2_glow/ring" unique_id=171061048]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle18" unique_id=1052084675]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle19" type="Node3D" parent="Nitro" unique_id=833956301]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000005, 0, -2.000005, 0, -1253.4664, 344.2559, 163.51123)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle19" unique_id=857823864]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle19/Nitro_can_MT2_glow" unique_id=2013813272]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle19/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=90303376]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle19/Nitro_can_MT2_glow" unique_id=360181796]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle19/Nitro_can_MT2_glow/ring" unique_id=1801419191]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle19" unique_id=129724877]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="NitroBottle20" type="Node3D" parent="Nitro" unique_id=822106081]
+transform = Transform3D(2, 0, 0, 0, 0, 2.000007, 0, -2.000007, 0, -1149.8638, 271.6239, 163.51123)
+script = ExtResource("7_qyr6j")
+
+[node name="Nitro_can_MT2_glow" type="Node3D" parent="Nitro/NitroBottle20" unique_id=1407098311]
+
+[node name="Nitro_can_MT2" type="Node3D" parent="Nitro/NitroBottle20/Nitro_can_MT2_glow" unique_id=921846870]
+transform = Transform3D(0.8660253, -8.607469e-07, -0.50000006, -8.526513e-14, 1, -1.7214937e-06, 0.50000006, 1.4908572e-06, 0.8660253, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle20/Nitro_can_MT2_glow/Nitro_can_MT2" unique_id=883071566]
+cast_shadow = 0
+mesh = ExtResource("8_d7xbm")
+
+[node name="ring" type="Node3D" parent="Nitro/NitroBottle20/Nitro_can_MT2_glow" unique_id=1226082391]
+transform = Transform3D(-1.2993531, 0, 0.041005887, 0.041005887, 0, 1.2993531, 0, 1.3, 0, 0.01259995, 0.1673832, 1.995363e-08)
+
+[node name="Mesh" type="MeshInstance3D" parent="Nitro/NitroBottle20/Nitro_can_MT2_glow/ring" unique_id=733319101]
+cast_shadow = 0
+mesh = ExtResource("9_egm44")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Nitro/NitroBottle20" unique_id=1114341325]
+root_node = NodePath("../Nitro_can_MT2_glow")
+libraries/nitro = ExtResource("10_yup6i")
+
+[node name="Props" type="Node3D" parent="." unique_id=1759143512]
+
+[node name="Barrel1DynamicExploding" type="RigidBody3D" parent="Props" unique_id=335274510]
+transform = Transform3D(0.97886676, -0.18427548, -0.08867019, 0.09021506, -4.754929e-07, 0.9959223, -0.18352409, -0.9828747, 0.016623959, -1490.0479, 317.23648, 166.02501)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1DynamicExploding" type="MeshInstance3D" parent="Props/Barrel1DynamicExploding" unique_id=469665010]
+transform = Transform3D(2, -2.9802322e-08, 2.4680048e-08, 0, 1.9999995, 8.568168e-08, -2.0023435e-08, 3.7252903e-09, 1.9999996, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1DynamicExploding" unique_id=1440635283]
+transform = Transform3D(1, 0, 4.1909516e-09, 0, 0.9999999, 0, -1.0011718e-08, 1.8626451e-09, 0.9999999, 0, 0, 0)
+shape = SubResource("BoxShape3D_1hjcl")
+
+[node name="Barrel1DynamicExploding2" type="RigidBody3D" parent="Props" unique_id=193419814]
+transform = Transform3D(0.97886676, -0.18427548, -0.08867019, 0.09021506, -4.754929e-07, 0.9959223, -0.18352409, -0.9828747, 0.016623959, -1490.5083, 317.23648, 163.56773)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1DynamicExploding" type="MeshInstance3D" parent="Props/Barrel1DynamicExploding2" unique_id=1363490491]
+transform = Transform3D(2, -2.9802322e-08, 2.4680048e-08, 0, 1.9999995, 8.568168e-08, -2.0023435e-08, 3.7252903e-09, 1.9999996, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1DynamicExploding2" unique_id=1289925878]
+transform = Transform3D(1, 0, 4.1909516e-09, 0, 0.9999999, 0, -1.0011718e-08, 1.8626451e-09, 0.9999999, 0, 0, 0)
+shape = SubResource("BoxShape3D_5jji4")
+
+[node name="Barrel1DynamicExploding3" type="RigidBody3D" parent="Props" unique_id=547226089]
+transform = Transform3D(0.97886676, -0.18427548, -0.08867019, 0.09021506, -4.7549287e-07, 0.9959223, -0.18352409, -0.98287463, 0.016623959, -1491.0085, 317.23648, 160.89986)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1DynamicExploding" type="MeshInstance3D" parent="Props/Barrel1DynamicExploding3" unique_id=838788072]
+transform = Transform3D(2.0000012, -2.9802322e-08, 9.313226e-09, 0, 1.9999989, 8.195639e-08, 6.0535967e-09, 0, 1.9999999, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1DynamicExploding3" unique_id=1929334151]
+transform = Transform3D(1, -1.4901161e-08, -3.4924597e-09, 0, 0.99999994, 0, 4.4237822e-09, 1.8626451e-09, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_242qc")
+
+[node name="Barrel1Dynamic" type="RigidBody3D" parent="Props" unique_id=792152421]
+transform = Transform3D(-0.6999658, -0.7141764, 4.2568235e-08, 0, 5.9604645e-08, 1, -0.7141764, 0.6999657, -4.1721208e-08, -1323.585, 402.7789, 161.62907)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1Dynamic" type="MeshInstance3D" parent="Props/Barrel1Dynamic" unique_id=292788299]
+transform = Transform3D(1.9999998, -1.7881393e-07, -8.5136456e-08, 0, 2, 2.026517e-07, 0, 0, 1.9999999, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1Dynamic" unique_id=1705582707]
+transform = Transform3D(1, 0, 0, 0, 1, -1.7763568e-15, 0, -1.7763568e-15, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_b0grw")
+
+[node name="Barrel1Dynamic2" type="RigidBody3D" parent="Props" unique_id=1232034435]
+transform = Transform3D(0.9199045, 0.39214247, 1.2741059e-07, -1.6391277e-07, 5.9604645e-08, 1, 0.39214247, -0.91990453, 1.1910773e-07, -1324.626, 402.7493, 164.48785)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1Dynamic" type="MeshInstance3D" parent="Props/Barrel1Dynamic2" unique_id=561290790]
+transform = Transform3D(2, 0, -6.983974e-08, 0, 2, -2.999252e-08, -7.1054274e-15, 0, 2, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1Dynamic2" unique_id=762254495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -3.5527137e-15, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_ut8vn")
+
+[node name="Barrel1Dynamic3" type="RigidBody3D" parent="Props" unique_id=466573266]
+transform = Transform3D(0.2499339, 0.9682629, 1.3032317e-07, -5.9604645e-08, -1.192093e-07, 1, 0.9682629, -0.2499339, 2.7918517e-08, -1323.2495, 402.5723, 165.71857)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1Dynamic" type="MeshInstance3D" parent="Props/Barrel1Dynamic3" unique_id=593915767]
+transform = Transform3D(2, 2.9802322e-08, 7.0702754e-08, 0, 1.9999999, 2.035177e-08, 3.5527137e-15, 3.1086245e-14, 2, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1Dynamic3" unique_id=2132308564]
+transform = Transform3D(1, 0, -1.7763568e-15, 0, 1, 1.7763568e-15, 1.7763568e-15, 8.881784e-16, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_fa64r")
+
+[node name="Barrel1Dynamic4" type="RigidBody3D" parent="Props" unique_id=24055181]
+transform = Transform3D(0.093858734, 0.99558556, 2.2338007e-07, 1.4901163e-07, -2.384186e-07, 1, 0.99558556, -0.09385874, -1.7073148e-07, -1323.1226, 404.6388, 165.5438)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1Dynamic" type="MeshInstance3D" parent="Props/Barrel1Dynamic4" unique_id=622836240]
+transform = Transform3D(1.9999996, 1.3411045e-07, 1.221957e-07, 0, 1.9999996, 1.9829722e-07, 2.842171e-14, -3.1974423e-14, 1.9999999, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1Dynamic4" unique_id=1467798260]
+transform = Transform3D(0.99999994, -7.450581e-09, 0, 7.450581e-09, 0.99999994, 8.881784e-15, 1.4210855e-14, -1.7763568e-15, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_ggcik")
+
+[node name="Barrel1Dynamic5" type="RigidBody3D" parent="Props" unique_id=896794732]
+transform = Transform3D(-0.5874856, 0.8092347, 1.8401046e-07, 1.4901163e-07, -1.1920929e-07, 1, 0.8092347, 0.5874856, -5.0551623e-08, -1321.833, 402.4729, 162.98813)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1Dynamic" type="MeshInstance3D" parent="Props/Barrel1Dynamic5" unique_id=290108926]
+transform = Transform3D(1.9999998, -5.9604645e-08, -6.999767e-08, 5.9604645e-08, 1.9999998, -1.3731534e-07, 2.842171e-14, -3.907985e-14, 2, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1Dynamic5" unique_id=96403513]
+transform = Transform3D(1, -2.9802322e-08, 7.1054274e-15, 2.9802322e-08, 1, -7.1054274e-15, 1.0658141e-14, -7.1054274e-15, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_vrqeb")
+
+[node name="Barrel1Dynamic6" type="RigidBody3D" parent="Props" unique_id=807315008]
+transform = Transform3D(0.9953796, 0.09601774, 3.6000552e-07, -3.501773e-07, -1.1920929e-07, 1, 0.09601773, -0.9953797, -8.503526e-08, -1332.5603, 403.1787, 158.6728)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1Dynamic" type="MeshInstance3D" parent="Props/Barrel1Dynamic6" unique_id=1208568772]
+transform = Transform3D(2, -1.4901161e-08, -1.1295958e-08, 0, 2, 6.7575655e-08, 7.6383344e-14, 2.842171e-14, 2.0000002, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1Dynamic6" unique_id=1067595234]
+transform = Transform3D(1, 0, 9.769963e-15, 0, 1, 0, 3.8191672e-14, 1.4210855e-14, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_pfkal")
+
+[node name="Barrel1DynamicExploding4" type="RigidBody3D" parent="Props" unique_id=199894577]
+transform = Transform3D(0.5195372, 0.003843436, -0.85443926, 0.012805672, -0.9999126, 0.0032886178, -0.8543519, -0.012650228, -0.519541, -1129.3701, 268.7231, 159.81343)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1DynamicExploding" type="MeshInstance3D" parent="Props/Barrel1DynamicExploding4" unique_id=606756664]
+transform = Transform3D(2, -3.7252903e-09, 0, 0, 2, 1.8626451e-09, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1DynamicExploding4" unique_id=391609449]
+transform = Transform3D(1, -9.313226e-10, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_u3r87")
+
+[node name="Barrel1DynamicExploding5" type="RigidBody3D" parent="Props" unique_id=1948857933]
+transform = Transform3D(0.9980245, 0.0628254, 0.0002985336, 0.0030423014, -0.05307412, 0.99858594, 0.0627524, -0.9966123, -0.053160407, -1127.5481, 269.1172, 162.85204)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1DynamicExploding" type="MeshInstance3D" parent="Props/Barrel1DynamicExploding5" unique_id=1346890548]
+transform = Transform3D(2, -1.4901161e-08, -6.519258e-09, 0, 2.0000014, 4.4703484e-08, 4.656613e-10, 0, 2.0000012, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1DynamicExploding5" unique_id=1853295888]
+transform = Transform3D(1.0000001, 0, 0, -7.450581e-09, 1.0000002, 0, 2.3283064e-10, 0, 1.0000001, 0, 0, 0)
+shape = SubResource("BoxShape3D_empgh")
+
+[node name="Barrel1DynamicExploding6" type="RigidBody3D" parent="Props" unique_id=1023216951]
+transform = Transform3D(0.9980245, 0.0628254, 0.0002985336, 0.0030423014, -0.05307412, 0.99858594, 0.0627524, -0.9966123, -0.053160407, -1128.7234, 269.05817, 161.73537)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1DynamicExploding" type="MeshInstance3D" parent="Props/Barrel1DynamicExploding6" unique_id=334776720]
+transform = Transform3D(2, -1.4901161e-08, -6.519258e-09, 0, 2.0000014, 4.4703484e-08, 4.656613e-10, 0, 2.0000012, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1DynamicExploding6" unique_id=1726890781]
+transform = Transform3D(1.0000001, 0, 0, -7.450581e-09, 1.0000002, 0, 2.3283064e-10, 0, 1.0000001, 0, 0, 0)
+shape = SubResource("BoxShape3D_85v2l")
+
+[node name="Barrel1DynamicExploding7" type="RigidBody3D" parent="Props" unique_id=218114151]
+transform = Transform3D(0.9980245, 0.0628254, 0.00029853336, 0.0030423014, -0.05307412, 0.99858594, 0.0627524, -0.9966123, -0.053160403, -1128.3148, 271.15906, 162.36589)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1DynamicExploding" type="MeshInstance3D" parent="Props/Barrel1DynamicExploding7" unique_id=2086413024]
+transform = Transform3D(2, -1.4901161e-08, -6.519258e-09, 0, 2.0000021, 5.9604645e-08, 4.656613e-10, 0, 2.0000021, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1DynamicExploding7" unique_id=189206911]
+transform = Transform3D(1.0000001, 0, 0, -7.450581e-09, 1.0000002, 0, 2.3283064e-10, 0, 1.0000001, 0, 0, 0)
+shape = SubResource("BoxShape3D_2rlhf")
+
+[node name="Barrel1DynamicExploding8" type="RigidBody3D" parent="Props" unique_id=299082667]
+transform = Transform3D(0.9980245, 0.00076734694, 0.062821455, 0.003042282, -0.9993427, -0.036125075, 0.06275243, 0.03624483, -0.99737084, -1129.8252, 268.93124, 164.65236)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1DynamicExploding" type="MeshInstance3D" parent="Props/Barrel1DynamicExploding8" unique_id=182604178]
+transform = Transform3D(1.9999998, 4.656613e-10, 0, 0, 2.000001, 7.450581e-09, 1.4901161e-08, -7.450581e-09, 2.0000007, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1DynamicExploding8" unique_id=2038133340]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, -3.7252903e-09, 0, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_q03bl")
+
+[node name="TireLarge2Dynamic" type="RigidBody3D" parent="Props" unique_id=1838103667]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1052.6211, 268.40707, 164.4504)
+collision_mask = 3
+mass = 0.03
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray()
+
+[node name="TireLarge2Dynamic" type="MeshInstance3D" parent="Props/TireLarge2Dynamic" unique_id=1714311537]
+cast_shadow = 0
+mesh = ExtResource("13_txhu4")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/TireLarge2Dynamic" unique_id=1068767607]
+shape = SubResource("BoxShape3D_tiido")
+
+[node name="TireLarge3Dynamic" type="RigidBody3D" parent="Props" unique_id=85825846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1052.2832, 269.62463, 166.75633)
+collision_mask = 3
+mass = 0.04
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray()
+
+[node name="TireLarge3Dynamic" type="MeshInstance3D" parent="Props/TireLarge3Dynamic" unique_id=1459436643]
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/TireLarge3Dynamic" unique_id=1769347310]
+shape = SubResource("BoxShape3D_rhnym")
+
+[node name="TireLarge3Dynamic2" type="RigidBody3D" parent="Props" unique_id=441681868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1052.2832, 270.59805, 166.53181)
+collision_mask = 3
+mass = 0.04
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray()
+
+[node name="TireLarge3Dynamic" type="MeshInstance3D" parent="Props/TireLarge3Dynamic2" unique_id=525629448]
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/TireLarge3Dynamic2" unique_id=671752581]
+shape = SubResource("BoxShape3D_7w8y2")
+
+[node name="TireLarge1Dynamic" type="RigidBody3D" parent="Props" unique_id=423309637]
+transform = Transform3D(0.7866974, -0.61733884, 0, 0.61733884, 0.7866974, 0, 0, 0, 1, -1054.0536, 268.84875, 166.38347)
+collision_mask = 3
+mass = 0.03
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray()
+
+[node name="TireLarge1Dynamic" type="MeshInstance3D" parent="Props/TireLarge1Dynamic" unique_id=129548532]
+cast_shadow = 0
+mesh = ExtResource("15_j4qcq")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/TireLarge1Dynamic" unique_id=1534198301]
+shape = SubResource("BoxShape3D_xn7j3")
+
+[node name="TireLarge2Dynamic2" type="RigidBody3D" parent="Props" unique_id=474798772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1052.6211, 269.10364, 164.28255)
+collision_mask = 3
+mass = 0.03
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray()
+
+[node name="TireLarge2Dynamic" type="MeshInstance3D" parent="Props/TireLarge2Dynamic2" unique_id=141390351]
+cast_shadow = 0
+mesh = ExtResource("13_txhu4")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/TireLarge2Dynamic2" unique_id=23781860]
+shape = SubResource("BoxShape3D_b42u7")
+
+[node name="WreckCarLarge1Dynamic" type="RigidBody3D" parent="Props" unique_id=1227282338]
+transform = Transform3D(-0.9932942, 0.033135872, -0.110764384, 0.030957961, 0.9992932, 0.021325318, 0.11139273, 0.017753273, -0.9936179, -1527.4244, 313.56668, 164.61673)
+collision_mask = 3
+mass = 0.3
+physics_material_override = SubResource("PhysicsMaterial_aaxid")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray()
+
+[node name="WreckCarLarge1Dynamic" type="MeshInstance3D" parent="Props/WreckCarLarge1Dynamic" unique_id=827089060]
+transform = Transform3D(0.9999999, 1.3969839e-09, 2.2351742e-08, 1.8626451e-09, 0.99999976, 0, 0, 1.8626451e-09, 0.9999998, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("16_aifdl")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/WreckCarLarge1Dynamic" unique_id=470190516]
+transform = Transform3D(0.9999999, 1.8626451e-09, 1.4901161e-08, 3.7252903e-09, 0.99919283, -0.040168755, -7.450581e-09, 0.040168755, 0.99919283, 0.064819336, 1.5982971, 1.4245148)
+shape = SubResource("BoxShape3D_si7p1")
+
+[node name="Shape2" type="CollisionShape3D" parent="Props/WreckCarLarge1Dynamic" unique_id=337539067]
+transform = Transform3D(0.99999994, 5.355105e-09, 7.450581e-09, -1.8626451e-09, 0.9999999, 1.8626451e-09, 7.450581e-09, 1.8626451e-09, 0.9999999, -0.032470703, 1.4530945, -1.7062988)
+shape = SubResource("BoxShape3D_khw4h")
+
+[node name="Shape3" type="CollisionShape3D" parent="Props/WreckCarLarge1Dynamic" unique_id=2128581305]
+transform = Transform3D(0.99999994, 5.5879354e-09, 0, -1.8626451e-09, 0.9999999, 1.8626451e-09, 7.450581e-09, 0, 1, -0.032470703, 0.8421631, -3.1074066)
+shape = SubResource("BoxShape3D_sj5a1")
+
+[node name="WreckCarMedium1Dynamic" type="RigidBody3D" parent="Props" unique_id=2087490040]
+transform = Transform3D(-0.9967681, 0, -0.080332555, 0, 1, 0, 0.080332555, 0, -0.9967681, -1529.731, 313.56403, 164.3719)
+collision_mask = 3
+mass = 0.05
+physics_material_override = SubResource("PhysicsMaterial_aaxid")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray()
+
+[node name="WreckCarMedium1Dynamic" type="MeshInstance3D" parent="Props/WreckCarMedium1Dynamic" unique_id=1245004838]
+cast_shadow = 0
+mesh = ExtResource("17_d4e37")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/WreckCarMedium1Dynamic" unique_id=2088819334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6000061, 0)
+shape = SubResource("BoxShape3D_ki3ap")
+
+[node name="WreckCarMedium2Dynamic" type="RigidBody3D" parent="Props" unique_id=879561663]
+transform = Transform3D(-0.99453425, 0, 0.104410835, 0, 1, 0, -0.104410835, 0, -0.99453425, -1531.8568, 313.58923, 164.23622)
+collision_mask = 3
+mass = 0.05
+physics_material_override = SubResource("PhysicsMaterial_aaxid")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray()
+
+[node name="WreckCarMedium2Dynamic" type="MeshInstance3D" parent="Props/WreckCarMedium2Dynamic" unique_id=1253678306]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("18_cb4fp")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/WreckCarMedium2Dynamic" unique_id=1970600641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3500061, -0.0020751953)
+shape = SubResource("BoxShape3D_wwc5h")
+
+[node name="WreckCarMedium3Dynamic" type="RigidBody3D" parent="Props" unique_id=2097929586]
+transform = Transform3D(0.98514235, -0.1717399, 0, 0.1717399, 0.98514235, 0, 0, 0, 1, -1530.5546, 314.5135, 164.26749)
+collision_mask = 3
+mass = 0.05
+physics_material_override = SubResource("PhysicsMaterial_aaxid")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray()
+
+[node name="WreckCarMedium3Dynamic" type="MeshInstance3D" parent="Props/WreckCarMedium3Dynamic" unique_id=31038519]
+transform = Transform3D(0.99999994, 1.4901161e-08, 0, -1.4901161e-08, 0.99999994, 0, 0, 0, 1, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("19_u1tnj")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/WreckCarMedium3Dynamic" unique_id=1707804843]
+transform = Transform3D(0.99999994, 1.4901161e-08, 0, -1.4901161e-08, 0.99999994, 0, 0, 0, 1, 0.048095703, 0.5500488, 0)
+shape = SubResource("BoxShape3D_21lmj")
+
+[node name="WreckCarMedium4Dynamic" type="RigidBody3D" parent="Props" unique_id=1168817150]
+transform = Transform3D(-0.9840895, 0, -0.17767383, 0, 1, 0, 0.17767383, 0, -0.9840895, -1534.7672, 313.56403, 164.25864)
+collision_mask = 3
+mass = 0.1
+physics_material_override = SubResource("PhysicsMaterial_aaxid")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray()
+
+[node name="WreckCarMedium4Dynamic" type="MeshInstance3D" parent="Props/WreckCarMedium4Dynamic" unique_id=892898771]
+cast_shadow = 0
+mesh = ExtResource("20_lq5eh")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/WreckCarMedium4Dynamic" unique_id=1925949149]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0.045547485)
+shape = SubResource("BoxShape3D_qeank")
+
+[node name="WreckCarLarge2Dynamic" type="RigidBody3D" parent="Props" unique_id=43044168]
+transform = Transform3D(-0.8996091, 0, -0.43669623, 0, 1, 0, 0.43669623, 0, -0.8996091, -1523.596, 313.56403, 163.87257)
+collision_mask = 3
+mass = 0.15
+physics_material_override = SubResource("PhysicsMaterial_aaxid")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray()
+
+[node name="WreckCarLarge2Dynamic" type="MeshInstance3D" parent="Props/WreckCarLarge2Dynamic" unique_id=205797407]
+cast_shadow = 0
+mesh = ExtResource("21_dblve")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/WreckCarLarge2Dynamic" unique_id=120657375]
+transform = Transform3D(0.99999994, -3.7252903e-09, 8.940697e-08, 1.0819852e-11, 0.9983189, 0.05796042, -2.9802322e-08, -0.05796042, 0.9983188, -0.00012207031, 0.60424805, 0.13201904)
+shape = SubResource("BoxShape3D_si10k")
+
+[node name="Shape2" type="CollisionShape3D" parent="Props/WreckCarLarge2Dynamic" unique_id=1833899311]
+transform = Transform3D(1, 1.8626451e-09, 0, 0, 0.99831885, 0.05796045, 2.9802322e-08, -0.057960447, 0.9983188, -0.00012207031, 1.3372192, -1.9395752)
+shape = SubResource("BoxShape3D_y7lw8")
+
+[node name="Barrel1DynamicExploding9" type="RigidBody3D" parent="Props" unique_id=1644504644]
+transform = Transform3D(0.19441885, 0.0007673383, -0.98091835, -0.035404164, -0.9993427, -0.007798888, -0.9802795, 0.036244847, -0.19426389, -1121.9121, 268.95538, 165.14987)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1DynamicExploding" type="MeshInstance3D" parent="Props/Barrel1DynamicExploding9" unique_id=1548051980]
+transform = Transform3D(1.9999989, 1.4901161e-08, 2.9802322e-08, 0, 2.000002, -9.313226e-10, 0, 0, 2.0000017, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1DynamicExploding9" unique_id=1802453214]
+transform = Transform3D(0.99999994, 3.7252903e-09, 0, 3.7252903e-09, 0.99999994, 0, 0, -4.656613e-10, 0.99999994, 0, 0, 0)
+shape = SubResource("BoxShape3D_wf2n1")
+
+[node name="Barrel1DynamicExploding10" type="RigidBody3D" parent="Props" unique_id=1248273058]
+transform = Transform3D(-0.96162593, 0.00076734467, 0.27436292, 0.009206831, -0.9993427, 0.035064388, 0.27420947, 0.03624484, 0.96098673, -1121.0785, 268.8036, 160.94699)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1DynamicExploding" type="MeshInstance3D" parent="Props/Barrel1DynamicExploding10" unique_id=1414387271]
+transform = Transform3D(1.9999996, 3.7252903e-09, 1.7881393e-07, 0, 2.0000038, 0, -5.9604645e-08, 0, 2.0000029, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1DynamicExploding10" unique_id=1083616339]
+transform = Transform3D(0.99999994, 9.313226e-10, 0, 0, 0.99999994, 0, -2.9802322e-08, 0, 0.99999994, 0, 0, 0)
+shape = SubResource("BoxShape3D_8c4qo")
+
+[node name="Barrel1DynamicExploding11" type="RigidBody3D" parent="Props" unique_id=387931570]
+transform = Transform3D(0.41331762, 0.0007673268, 0.91058666, 0.03332102, -0.9993427, -0.014282376, 0.9099771, 0.03624483, -0.41307148, -1123.8972, 268.85904, 162.53584)
+collision_mask = 3
+mass = 0.01
+physics_material_override = SubResource("PhysicsMaterial_gl520")
+sleeping = true
+angular_damp = 0.05
+script = ExtResource("11_6i1lr")
+hit_sounds = PackedStringArray("barrel_collision_01")
+
+[node name="Barrel1DynamicExploding" type="MeshInstance3D" parent="Props/Barrel1DynamicExploding11" unique_id=742051790]
+transform = Transform3D(1.9999988, 1.4901161e-08, 5.9604645e-08, 0, 2.0000026, 0, 0, 0, 2.0000029, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("12_ig665")
+
+[node name="Shape" type="CollisionShape3D" parent="Props/Barrel1DynamicExploding11" unique_id=506035189]
+transform = Transform3D(0.99999994, -3.7252903e-09, 0, -3.7252903e-09, 0.99999994, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_lowys")
+
+[node name="Scenery" type="Node3D" parent="." unique_id=1931088513]
+
+[node name="finishline_podium" type="MeshInstance3D" parent="Scenery" unique_id=1617308374]
+physics_interpolation_mode = 2
+transform = Transform3D(-1, 0, 0, 0, 0.04349217, 0.9990538, 0, 0.9990538, -0.043492198, -1072.7817, 267.58392, 163.83601)
+mesh = ExtResource("22_ix4fb")
+
+[node name="truss_light" type="MeshInstance3D" parent="Scenery" unique_id=665472994]
+physics_interpolation_mode = 2
+transform = Transform3D(0.063387714, -0.20083535, -0.1524708, -0.24088527, -0.0017549889, -0.097833216, 0.074541375, 0.16511296, -0.18649788, -1071.1954, 274.34598, 167.02866)
+mesh = ExtResource("23_i47ux")
+
+[node name="truss_light2" type="MeshInstance3D" parent="Scenery" unique_id=1415002138]
+physics_interpolation_mode = 2
+transform = Transform3D(0.053475227, 0.18359925, -0.176159, -0.24975768, 0.0034956886, -0.072173774, -0.048596952, 0.1840636, 0.17708527, -1071.1888, 274.13635, 160.09808)
+mesh = ExtResource("23_i47ux")
+
+[node name="RampMedium" type="MeshInstance3D" parent="Scenery" unique_id=1589097172]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 0.59934086, -0.52989674, -2.3841858e-07, 0.52989674, 0.59934086, 0.8, 1.9073487e-07, 1.4305115e-07, -1261.9657, 343.5543, 163.5438)
+cast_shadow = 0
+mesh = ExtResource("24_1dyyy")
+
+[node name="RampMedium2" type="MeshInstance3D" parent="Scenery" unique_id=668557834]
+physics_interpolation_mode = 2
+transform = Transform3D(0, -0.016975591, -0.7998199, -2.0861625e-08, 0.7998199, -0.016975591, 0.8, 2.0861625e-08, 0, -1713.6722, 292.27914, 165.15952)
+cast_shadow = 0
+mesh = ExtResource("24_1dyyy")
+
+[node name="RampMedium3" type="MeshInstance3D" parent="Scenery" unique_id=19940379]
+physics_interpolation_mode = 2
+transform = Transform3D(0, -0.15446424, -0.7849464, -2.9802322e-08, 0.7849464, -0.15446424, 0.8, 2.9802322e-08, 0, -1821.1245, 292.48297, 165.15952)
+cast_shadow = 0
+mesh = ExtResource("24_1dyyy")
+
+[node name="StartlinePodium" type="MeshInstance3D" parent="Scenery" unique_id=1456131346]
+physics_interpolation_mode = 2
+transform = Transform3D(-1, -8.742278e-08, 0, 0, 0, 1, -8.742278e-08, 1, 0, -1891.215, 292.46167, 165.3826)
+cast_shadow = 0
+mesh = ExtResource("25_p433r")
+
+[node name="startline_frontledge" type="MeshInstance3D" parent="Scenery" unique_id=841652626]
+physics_interpolation_mode = 2
+transform = Transform3D(-0.55059475, 1.63676e-08, 0.10608427, 0.15608825, -1.2747404e-08, 0.3742078, 1.5386103e-08, 0.7150369, 4.242905e-09, -1887.6128, 293.46786, 165.3826)
+cast_shadow = 0
+mesh = ExtResource("26_3mst4")
+
+[node name="truss_light3" type="MeshInstance3D" parent="Scenery" unique_id=2090461532]
+physics_interpolation_mode = 2
+transform = Transform3D(-0.09416652, -0.05875237, 0.23511873, -0.24136178, 3.4868716e-08, -0.096666865, 0.021843849, -0.25327483, -0.054540694, -1896.711, 299.15585, 168.61902)
+mesh = ExtResource("23_i47ux")
+
+[node name="truss_light4" type="MeshInstance3D" parent="Scenery" unique_id=618839937]
+physics_interpolation_mode = 2
+transform = Transform3D(-0.039059527, 0.19253142, 0.17031202, -0.23963454, 0.035054848, -0.09458626, -0.09300399, -0.17118126, 0.17218423, -1896.668, 299.1861, 161.92747)
+mesh = ExtResource("23_i47ux")
+
+[node name="large_steel_plate_01" type="MeshInstance3D" parent="Scenery" unique_id=1710702180]
+physics_interpolation_mode = 2
+transform = Transform3D(5.3964374e-08, 0.14631113, 1.99762, 7.742925e-09, 2.99643, -0.09754076, -3, 1.0365574e-08, 3.5681687e-08, -1251.6852, 340.811, 163.57928)
+cast_shadow = 0
+mesh = ExtResource("27_bwh0i")
+
+[node name="large_steel_plate_02" type="MeshInstance3D" parent="Scenery" unique_id=740263271]
+physics_interpolation_mode = 2
+transform = Transform3D(0.017919783, -1.3514719, 1.7854723, 0.009042187, 2.6783433, 0.9009358, -2.999849, 0, 0.030107792, -1704.0509, 297.5122, 165.19499)
+cast_shadow = 0
+mesh = ExtResource("27_bwh0i")
+
+[node name="StoneLarge2" type="MeshInstance3D" parent="Scenery" unique_id=1831780218]
+physics_interpolation_mode = 2
+transform = Transform3D(-0.9626198, 0, -0.27085572, 0, 1, 0, 0.27085572, 0, -0.9626198, -1068.1892, 267.3089, 175.1563)
+cast_shadow = 0
+mesh = ExtResource("28_rapkr")
+
+[node name="large_steel_pipe_02" type="MeshInstance3D" parent="Scenery" unique_id=96908560]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 1, 0, 0, 0, -1, -0.9999999, 0, 0, -1816.8993, 290.38287, 162.98729)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="large_steel_pipe_03" type="MeshInstance3D" parent="Scenery" unique_id=1446760653]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 1, 0, 0, 0, -1, -0.9999999, 0, 0, -1819.2535, 290.1239, 167.18062)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="large_steel_pipe_04" type="MeshInstance3D" parent="Scenery" unique_id=987306941]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 1, 0, 0, 0, -1, -0.9999999, 0, 0, -1819.2535, 290.1239, 162.80782)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="large_steel_pipe_05" type="MeshInstance3D" parent="Scenery" unique_id=575275949]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 1, 0, 0, 0, -1, -0.9999999, 0, 0, -1709.2262, 289.66327, 163.06308)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="large_steel_pipe_06" type="MeshInstance3D" parent="Scenery" unique_id=1324997358]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 1, 0, 0, 0, -1, -0.9999999, 0, 0, -1709.2262, 289.66327, 167.24991)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="large_steel_pipe_07" type="MeshInstance3D" parent="Scenery" unique_id=1627041368]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 1, 0, 0, 0, -1, -0.9999999, 0, 0, -1711.8267, 289.58517, 167.24991)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="large_steel_pipe_08" type="MeshInstance3D" parent="Scenery" unique_id=1043533867]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 1, 0, 0, 0, -1, -0.9999999, 0, 0, -1711.8267, 289.58517, 163.16492)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="large_steel_pipe_09" type="MeshInstance3D" parent="Scenery" unique_id=1007265664]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 0.6907823, -0.7230629, 0, -0.7230629, -0.6907823, -0.9999999, 0, 0, -1706.5236, 295.10712, 166.96901)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="large_steel_pipe_10" type="MeshInstance3D" parent="Scenery" unique_id=1618191253]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 0.6907823, -0.7230629, 0, -0.7230629, -0.6907823, -0.9999999, 0, 0, -1706.5236, 295.10712, 163.16147)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="large_steel_pipe_11" type="MeshInstance3D" parent="Scenery" unique_id=156911147]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 0.848674, -0.52891624, 0, -0.52891624, -0.848674, -0.9999999, 0, 0, -1253.723, 338.52594, 165.15253)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="large_steel_pipe_12" type="MeshInstance3D" parent="Scenery" unique_id=1767561301]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 0.848674, -0.52891624, 0, -0.52891624, -0.848674, -0.9999999, 0, 0, -1253.723, 338.52594, 162.05927)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="StoneLarge3" type="MeshInstance3D" parent="Scenery" unique_id=1640384582]
+physics_interpolation_mode = 2
+transform = Transform3D(0.50763565, 0, 0.86157185, 0, 1, 0, -0.86157185, 0, 0.50763565, -1060.4393, 267.09845, 175.73332)
+cast_shadow = 0
+mesh = ExtResource("28_rapkr")
+
+[node name="large_steel_plate_03" type="MeshInstance3D" parent="Scenery" unique_id=1417577823]
+physics_interpolation_mode = 2
+transform = Transform3D(0.016125731, 1.7863201, 1.6067185, -0.011951592, 2.4101994, -1.19082, -2.999849, 0, 0.030107792, -1697.3486, 296.87915, 165.19499)
+cast_shadow = 0
+mesh = ExtResource("27_bwh0i")
+
+[node name="large_steel_plate_04" type="MeshInstance3D" parent="Scenery" unique_id=1178539486]
+physics_interpolation_mode = 2
+transform = Transform3D(0.016125731, 1.7863201, 1.6067185, -0.011951592, 2.4101994, -1.19082, -2.999849, 0, 0.030107792, -1690.9314, 292.12292, 165.31235)
+cast_shadow = 0
+mesh = ExtResource("27_bwh0i")
+
+[node name="StoneLarge4" type="MeshInstance3D" parent="Scenery" unique_id=767635105]
+physics_interpolation_mode = 2
+transform = Transform3D(1.3116329, 1.1544839, 2.226138, -0.5860569, 2.5838084, -0.9946716, -2.43825, 1.2651086e-07, 1.4366083, -1223.0884, 293.97278, 146.07367)
+cast_shadow = 0
+mesh = ExtResource("28_rapkr")
+
+[node name="StoneLarge5" type="MeshInstance3D" parent="Scenery" unique_id=2124367539]
+physics_interpolation_mode = 2
+transform = Transform3D(2.727685, 0.2051643, 0.7256369, -0.21485913, 2.8218148, 0.009828501, -0.7228254, -0.064564854, 2.7353733, -1598.805, 322.19406, 165.87436)
+cast_shadow = 0
+mesh = ExtResource("28_rapkr")
+
+[node name="StoneLarge6" type="MeshInstance3D" parent="Scenery" unique_id=1857537469]
+physics_interpolation_mode = 2
+transform = Transform3D(2.9137774, -0.15285765, -1.5083809, 0.2723749, 3.267483, 0.19503027, 1.4914385, -0.29809287, 2.9112597, -1593.4495, 325.96115, 143.92697)
+cast_shadow = 0
+mesh = ExtResource("28_rapkr")
+
+[node name="StoneLarge7" type="MeshInstance3D" parent="Scenery" unique_id=463693557]
+physics_interpolation_mode = 2
+transform = Transform3D(-1.3705723, 0.89598364, 2.6999009, 0.15440425, 3.01594, -0.92248344, -2.840495, -0.2683816, -1.3528787, -1320.6206, 396.5746, 139.74315)
+cast_shadow = 0
+mesh = ExtResource("28_rapkr")
+
+[node name="StoneLarge8" type="MeshInstance3D" parent="Scenery" unique_id=610211732]
+physics_interpolation_mode = 2
+transform = Transform3D(-0.8288112, -0.99095553, 1.2265217, -0.54201293, 3.971783, 0.2054358, -1.9388695, -0.68671083, -0.5817328, -1344.2557, 398.3849, 139.29907)
+cast_shadow = 0
+mesh = ExtResource("28_rapkr")
+
+[node name="medium_car_wreck_01" type="MeshInstance3D" parent="Scenery" unique_id=610074678]
+physics_interpolation_mode = 2
+transform = Transform3D(0.03259558, -0.2016332, -1.3862839, -0.029764721, 1.3862464, -0.2023276, 1.4005547, 0.034153312, 0.027963586, -1177.5201, 274.6498, 164.21422)
+cast_shadow = 0
+mesh = ExtResource("17_d4e37")
+
+[node name="StoneLarge1" type="MeshInstance3D" parent="Scenery" unique_id=1971627014]
+physics_interpolation_mode = 2
+transform = Transform3D(0.69616175, 0.18373589, 0, -0.18373589, 0.69616175, 0, 0, 0, 0.72, -1176.4712, 273.55988, 166.07668)
+cast_shadow = 0
+mesh = ExtResource("30_agjo7")
+
+[node name="StoneLarge9" type="MeshInstance3D" parent="Scenery" unique_id=535706588]
+physics_interpolation_mode = 2
+transform = Transform3D(0.29496464, 0.18904112, 0.8182525, -0.06410766, 0.86979383, -0.17783912, -0.83735526, 0, 0.3018508, -1174.9258, 272.90265, 162.54837)
+cast_shadow = 0
+mesh = ExtResource("30_agjo7")
+
+[node name="TireLarge3" type="MeshInstance3D" parent="Scenery" unique_id=1447313328]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1052.2617, 268.60995, 166.65977)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge4" type="MeshInstance3D" parent="Scenery" unique_id=737323459]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 268.60995, 166.65977)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge5" type="MeshInstance3D" parent="Scenery" unique_id=446618892]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 268.60995, 164.60767)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge6" type="MeshInstance3D" parent="Scenery" unique_id=414561111]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1052.5792, 268.60995, 168.81335)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge7" type="MeshInstance3D" parent="Scenery" unique_id=1914043500]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8193, 268.60995, 168.81335)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge8" type="MeshInstance3D" parent="Scenery" unique_id=1521874091]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 269.5799, 166.65977)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge9" type="MeshInstance3D" parent="Scenery" unique_id=1260434275]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 270.5474, 166.65962)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge10" type="MeshInstance3D" parent="Scenery" unique_id=1391750302]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 271.5133, 166.91049)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge11" type="MeshInstance3D" parent="Scenery" unique_id=481905505]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8193, 269.57443, 168.81335)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge12" type="MeshInstance3D" parent="Scenery" unique_id=850766967]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8193, 270.54718, 168.81335)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge13" type="MeshInstance3D" parent="Scenery" unique_id=166417088]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 269.58398, 164.5683)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge14" type="MeshInstance3D" parent="Scenery" unique_id=1250050901]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 270.5472, 164.3777)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge15" type="MeshInstance3D" parent="Scenery" unique_id=1104026571]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 271.50867, 164.44238)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge16" type="MeshInstance3D" parent="Scenery" unique_id=1153916423]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 272.46667, 164.60767)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="TireLarge17" type="MeshInstance3D" parent="Scenery" unique_id=115893309]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1050.1593, 272.47574, 166.98561)
+cast_shadow = 0
+mesh = ExtResource("14_jphnh")
+
+[node name="barn" type="MeshInstance3D" parent="Scenery" unique_id=1864470744]
+physics_interpolation_mode = 2
+transform = Transform3D(-1.7998846, -0.008954197, 0.018347448, 0.01684179, 0.2631113, 1.7805867, -0.011539525, 1.7806438, -0.26301077, -1687.1343, 295.23, 142.88809)
+mesh = ExtResource("31_7aooq")
+
+[node name="HillGrassy1" type="MeshInstance3D" parent="Scenery" unique_id=786202348]
+physics_interpolation_mode = 2
+transform = Transform3D(2.821115, 0, 0, 0, 2, 0, 0, 0, 1, -1852.469, 278.7908, 101.2798)
+cast_shadow = 0
+mesh = ExtResource("32_jij1b")
+
+[node name="HillGrassy2" type="MeshInstance3D" parent="Scenery" unique_id=541175068]
+physics_interpolation_mode = 2
+transform = Transform3D(1.7804371, 0.100225806, -0.38471198, -7.191315e-09, 2.7308078, 0.09454813, 0.74599135, -0.23920618, 0.91818154, -1675.48, 275.8873, 94.47918)
+cast_shadow = 0
+mesh = ExtResource("33_rxca4")
+
+[node name="HillGrassy3" type="MeshInstance3D" parent="Scenery" unique_id=1799261088]
+physics_interpolation_mode = 2
+transform = Transform3D(3.221168, 0, 0, 0, 2.9980483, 0.048015334, 0, -0.10819732, 1.3304608, -1443.145, 278.4759, 85.25624)
+cast_shadow = 0
+mesh = ExtResource("34_uiqwy")
+
+[node name="HillGrassy4-mirror" type="MeshInstance3D" parent="Scenery" unique_id=463694945]
+physics_interpolation_mode = 2
+transform = Transform3D(3.41086, 0, 0, 0, -3, 0, 0, 0, 1, -1113.407, 265.7759, 69.45084)
+mesh = ExtResource("35_50e62")
+
+[node name="HillGrassy3-mirror" type="MeshInstance3D" parent="Scenery" unique_id=1910215861]
+physics_interpolation_mode = 2
+transform = Transform3D(2.176816, 0, 0, 0, -3, 0, 0, 0, 1.331327, -1386.401, 277.1752, 72.83578)
+cast_shadow = 0
+mesh = ExtResource("34_uiqwy")
+
+[node name="HillGrassy4" type="MeshInstance3D" parent="Scenery" unique_id=562354046]
+physics_interpolation_mode = 2
+transform = Transform3D(3.171839, 0.021022001, -0.08183994, 0, 2.4705136, 0.08373107, 0.29047412, -0.22955024, 0.8936532, -1175.242, 257.9728, 101.7395)
+cast_shadow = 0
+mesh = ExtResource("33_rxca4")
+
+[node name="HillGrassy5" type="MeshInstance3D" parent="Scenery" unique_id=1759015527]
+physics_interpolation_mode = 2
+transform = Transform3D(2.821115, 0, 0, 0, 2, 0, 0, 0, 1, -1852.469, 278.7908, 2.477509)
+cast_shadow = 0
+mesh = ExtResource("32_jij1b")
+
+[node name="HillGrassy6" type="MeshInstance3D" parent="Scenery" unique_id=1494789695]
+physics_interpolation_mode = 2
+transform = Transform3D(2.8156033, 0.12495761, 0, -0.1762599, 1.9960926, 0, 0, 0, 1, -1555.752, 276.9768, -97.07462)
+cast_shadow = 0
+mesh = ExtResource("32_jij1b")
+
+[node name="HillGrassy7" type="MeshInstance3D" parent="Scenery" unique_id=1986908760]
+physics_interpolation_mode = 2
+transform = Transform3D(-3.6022387, -0.00035700973, 0.007969663, -1.3105026e-11, 3.6228218, 0.032737095, -0.01764388, 0.07288839, -1.6271152, -1291.847, 260.0046, -106.5596)
+cast_shadow = 0
+mesh = ExtResource("32_jij1b")
+
+[node name="HillGrassy8" type="MeshInstance3D" parent="Scenery" unique_id=243317061]
+physics_interpolation_mode = 2
+transform = Transform3D(2.821115, 0, 0, 0, 3.0259767, 0.25577062, 0, -0.4584417, 1.6882321, -1024.147, 255.9139, -8.379585)
+cast_shadow = 0
+mesh = ExtResource("32_jij1b")
+
+[node name="HillGrassy9" type="MeshInstance3D" parent="Scenery" unique_id=1624121051]
+physics_interpolation_mode = 2
+transform = Transform3D(-3.1891549, 6.1118044e-09, -0.18723114, 0.0047561596, 2.9998345, -0.0138387205, 0.45298395, -0.031497084, -1.3180231, -1447.606, 279.511, -24.15658)
+cast_shadow = 0
+mesh = ExtResource("34_uiqwy")
+
+[node name="HillGrassy10" type="MeshInstance3D" parent="Scenery" unique_id=409548918]
+physics_interpolation_mode = 2
+transform = Transform3D(3.221168, 0, 0, 0, 2.9998345, 0.013977621, 0, -0.031497043, 1.3312535, -1728.755, 278.7943, -92.4227)
+cast_shadow = 0
+mesh = ExtResource("34_uiqwy")
+
+[node name="HillGrassy11" type="MeshInstance3D" parent="Scenery" unique_id=521350652]
+physics_interpolation_mode = 2
+transform = Transform3D(-1.9971546, -0.14571305, 0.58605963, -0.13680594, 3.6230028, -0.028324675, -1.1268083, -0.18160743, -1.035293, -1657.149, 273.9768, 4.540035)
+cast_shadow = 0
+mesh = ExtResource("33_rxca4")
+
+[node name="HillGrassy12" type="MeshInstance3D" parent="Scenery" unique_id=734889499]
+physics_interpolation_mode = 2
+transform = Transform3D(3.7427697, 0.024805961, -0.14990677, 0, 2.9152057, 0.15337077, 0.34275946, -0.27086928, 1.6369106, -1868.413, 275.1722, -75.18587)
+cast_shadow = 0
+mesh = ExtResource("33_rxca4")
+
+[node name="HillGrassy13" type="MeshInstance3D" parent="Scenery" unique_id=1662385807]
+physics_interpolation_mode = 2
+transform = Transform3D(-2.8166547, 0, 0.056211364, 0, 2, 0, -0.15857872, 0, -0.9984189, -1139.603, 266.1324, 63.05826)
+cast_shadow = 0
+mesh = ExtResource("32_jij1b")
+
+[node name="HillGrassy14" type="MeshInstance3D" parent="Scenery" unique_id=524010301]
+physics_interpolation_mode = 2
+transform = Transform3D(-1.9287188, 0.100225806, 0.02025148, 0.06683498, 2.7308078, -0.08798095, -0.04512389, -0.2392062, -0.9959161, -1001.036, 257.6519, 99.3745)
+cast_shadow = 0
+mesh = ExtResource("33_rxca4")
+
+[node name="HillGrassy15" type="MeshInstance3D" parent="Scenery" unique_id=690687681]
+physics_interpolation_mode = 2
+transform = Transform3D(3.212284, -0.0063193054, -0.12104383, -0.011053455, 2.2923148, -0.13554026, 0.23881654, 0.19109815, 1.6218684, -993.2966, 263.5122, -128.1728)
+cast_shadow = 0
+mesh = ExtResource("34_uiqwy")
+
+[node name="HillGrassy16" type="MeshInstance3D" parent="Scenery" unique_id=339112652]
+physics_interpolation_mode = 2
+transform = Transform3D(4.02646, 0, 0, 0, 2.4031234, 0.06001918, 0, -0.086726926, 1.6630764, -844.9192, 262.3028, 13.52559)
+cast_shadow = 0
+mesh = ExtResource("34_uiqwy")
+
+[node name="HillGrassy17" type="MeshInstance3D" parent="Scenery" unique_id=460632784]
+physics_interpolation_mode = 2
+transform = Transform3D(-4.816359, 0.22554106, 0.047099847, 0.21039464, 5.2587986, 0.064018875, -0.11123098, 0.18103284, -1.9183551, -628.4275, 243.6981, -113.4643)
+cast_shadow = 0
+mesh = ExtResource("33_rxca4")
+
+[node name="HillGrassy18" type="MeshInstance3D" parent="Scenery" unique_id=1100944876]
+physics_interpolation_mode = 2
+transform = Transform3D(-3.6022387, -0.00025161242, 0.0062529566, -1.3105026e-11, 2.5532832, 0.02568536, -0.01764388, 0.051370103, -1.2766263, -813.5748, 264.4151, 79.94318)
+cast_shadow = 0
+mesh = ExtResource("32_jij1b")
+
+[node name="HillGrassy19" type="MeshInstance3D" parent="Scenery" unique_id=388850455]
+physics_interpolation_mode = 2
+transform = Transform3D(1.997124, 2.6849705e-08, -2.4877614e-10, -1.1147501e-08, 4.798089, 0.047171, 7.824213e-10, -0.17315945, 1.3070651, -1490.801, 280.9983, 93.67297)
+cast_shadow = 0
+mesh = ExtResource("34_uiqwy")
+
+[node name="HillGrassy20" type="MeshInstance3D" parent="Scenery" unique_id=243319496]
+physics_interpolation_mode = 2
+transform = Transform3D(2.736815, 0.16233344, 0.23626146, -0.15140834, 2.934294, -0.013070658, -0.6675399, 1.5053242e-08, 0.9716016, -1283.711, 265.5343, 3.914201)
+cast_shadow = 0
+mesh = ExtResource("32_jij1b")
+
+[node name="block_medium_hilltop" type="MeshInstance3D" parent="Scenery" unique_id=1161783469]
+physics_interpolation_mode = 2
+transform = Transform3D(0, -300, 0, 0, 0, 300, -300, 0, 0, -1386.7952, 398.0695, 163.12914)
+cast_shadow = 0
+mesh = ExtResource("36_rqfu4")
+
+[node name="block_medium_hilltop_peak" type="MeshInstance3D" parent="Scenery" unique_id=744154846]
+physics_interpolation_mode = 2
+transform = Transform3D(0, -292.4438, -66.90769, 0, -66.90771, 292.4438, -300, 0, 0, -1700.8375, 284.51056, 163.38618)
+cast_shadow = 0
+mesh = ExtResource("37_uwubq")
+
+[node name="block_medium_hill_round" type="MeshInstance3D" parent="Scenery" unique_id=2096962291]
+physics_interpolation_mode = 2
+transform = Transform3D(0, -300, 0, 0, 0, 300, -300, 0, 0, -1645.9968, 308.92856, 163.38618)
+cast_shadow = 0
+mesh = ExtResource("38_lsbhx")
+
+[node name="block_medium_uphill_turn" type="MeshInstance3D" parent="Scenery" unique_id=1756295050]
+physics_interpolation_mode = 2
+transform = Transform3D(0, -300, 0, 0, 0, 300, -300, 0, 0, -1539.5234, 309.11887, 163.50412)
+cast_shadow = 0
+mesh = ExtResource("39_cngnu")
+
+[node name="medium_flat" type="MeshInstance3D" parent="Scenery" unique_id=434763119]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 300, 0, 0, 0, 300, 300, 0, 0, -1751.81, 288.23935, 163.4343)
+cast_shadow = 0
+mesh = ExtResource("40_nno04")
+
+[node name="medium_flat2" type="MeshInstance3D" parent="Scenery" unique_id=2005633750]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 299.9999, 0, 0, 0, 299.9999, 299.9999, 0, 0, -1644.6687, 288.23935, 163.4343)
+cast_shadow = 0
+mesh = ExtResource("40_nno04")
+
+[node name="medium_flat3" type="MeshInstance3D" parent="Scenery" unique_id=785416128]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 299.9999, 0, 0, 0, 299.9999, 299.9999, 0, 0, -1859.0001, 288.23935, 163.4343)
+cast_shadow = 0
+mesh = ExtResource("40_nno04")
+
+[node name="medium_flat4" type="MeshInstance3D" parent="Scenery" unique_id=1595753268]
+physics_interpolation_mode = 2
+transform = Transform3D(12.793954, 247.0228, -169.75278, -18.564896, 170.2342, 246.3242, 299.15146, -6.2584855e-05, 22.54641, -1349.1951, 394.2189, 163.32158)
+cast_shadow = 0
+mesh = ExtResource("40_nno04")
+
+[node name="medium_flat5" type="MeshInstance3D" parent="Scenery" unique_id=983466388]
+physics_interpolation_mode = 2
+transform = Transform3D(-13.586283, 192.23076, 229.91895, -18.01479, -230.26282, 191.45363, 299.15027, -5.135992, 21.971361, -1223.7079, 290.40918, 161.11209)
+cast_shadow = 0
+mesh = ExtResource("40_nno04")
+
+[node name="block_medium_uphill_turn2" type="MeshInstance3D" parent="Scenery" unique_id=1196553074]
+physics_interpolation_mode = 2
+transform = Transform3D(1.2384653, 299.84824, 9.460625, -2.3375897, -9.450781, 299.842, 299.98834, -1.3115376, 2.2974014, -1122.4802, 263.60565, 162.3196)
+cast_shadow = 0
+mesh = ExtResource("39_cngnu")
+
+[node name="medium_flat6" type="MeshInstance3D" parent="Scenery" unique_id=538016647]
+physics_interpolation_mode = 2
+transform = Transform3D(-11.06923, 299.7946, -0.9121835, -6.4855924, 0.67312765, 299.92917, 299.72568, 11.086338, 6.4562917, -1015.6203, 263.70767, 165.36632)
+cast_shadow = 0
+mesh = ExtResource("40_nno04")
+
+[node name="medium_flat7" type="MeshInstance3D" parent="Scenery" unique_id=985484224]
+physics_interpolation_mode = 2
+transform = Transform3D(-13.889412, 299.67715, -0.91221035, -6.4916453, 0.6121163, 299.92917, 299.6081, 13.905842, 6.4562917, -910.176, 263.92096, 170.36017)
+cast_shadow = 0
+mesh = ExtResource("40_nno04")
+
+[node name="BillBoardMedium" type="MeshInstance3D" parent="Scenery" unique_id=1438417072]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1873.788, 290.7732, 151.0992)
+cast_shadow = 0
+mesh = ExtResource("41_nbuma")
+
+[node name="TreeSummer5" type="MeshInstance3D" parent="Scenery" unique_id=735520710]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1840.914, 290.4317, 148.8422)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer3" type="MeshInstance3D" parent="Scenery" unique_id=699083799]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1854.369, 292.6723, 158.561)
+cast_shadow = 0
+mesh = ExtResource("43_wvy2h")
+
+[node name="BushSummer1" type="MeshInstance3D" parent="Scenery" unique_id=2003713162]
+physics_interpolation_mode = 2
+transform = Transform3D(2.5344, 0, 0, 0, 2.5321681, 0.10633805, 0, -0.10633805, 2.5321681, -1878.306, 290.9161, 151.7089)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="BushSummer3" type="MeshInstance3D" parent="Scenery" unique_id=1997503805]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1896.185, 292.4385, 150.5855)
+cast_shadow = 0
+mesh = ExtResource("45_ed3y5")
+
+[node name="StoneMediumDec2" type="MeshInstance3D" parent="Scenery" unique_id=341895460]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1883.831, 290.8393, 177.6611)
+cast_shadow = 0
+mesh = ExtResource("46_hq4ab")
+
+[node name="StoneMediumDec3" type="MeshInstance3D" parent="Scenery" unique_id=605938557]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1901.096, 292.1985, 147.8164)
+cast_shadow = 0
+mesh = ExtResource("46_hq4ab")
+
+[node name="StoneMediumDec4" type="MeshInstance3D" parent="Scenery" unique_id=1817473314]
+physics_interpolation_mode = 2
+transform = Transform3D(2.75, 0, 0, 0, 2.75, 0, 0, 0, 2.75, -1845.362, 291.1334, 149.9437)
+cast_shadow = 0
+mesh = ExtResource("47_x3if8")
+
+[node name="StoneMediumDec5" type="MeshInstance3D" parent="Scenery" unique_id=970888228]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1738.581, 291.0328, 174.7771)
+cast_shadow = 0
+mesh = ExtResource("46_hq4ab")
+
+[node name="StoneMediumDec6" type="MeshInstance3D" parent="Scenery" unique_id=2024676503]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1823.628, 290.2654, 171.1788)
+cast_shadow = 0
+mesh = ExtResource("46_hq4ab")
+
+[node name="StoneMediumDec7" type="MeshInstance3D" parent="Scenery" unique_id=233730642]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1756.833, 289.805, 171.3451)
+cast_shadow = 0
+mesh = ExtResource("48_fxhcd")
+
+[node name="TreeSummer4" type="MeshInstance3D" parent="Scenery" unique_id=384150878]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1643.582, 291.7946, 148.3454)
+cast_shadow = 0
+mesh = ExtResource("43_wvy2h")
+
+[node name="TreeSummer6" type="MeshInstance3D" parent="Scenery" unique_id=1105488631]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1640.459, 288.311, 180.0894)
+cast_shadow = 0
+mesh = ExtResource("43_wvy2h")
+
+[node name="StoneMediumDec8" type="MeshInstance3D" parent="Scenery" unique_id=505618408]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1646.963, 291.6489, 152.6209)
+cast_shadow = 0
+mesh = ExtResource("47_x3if8")
+
+[node name="StoneMediumDec9" type="MeshInstance3D" parent="Scenery" unique_id=1210279590]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1724.125, 288.9326, 178.9676)
+cast_shadow = 0
+mesh = ExtResource("49_iev53")
+
+[node name="StoneMediumDec10" type="MeshInstance3D" parent="Scenery" unique_id=730888242]
+physics_interpolation_mode = 2
+transform = Transform3D(4.8336, 0, 0, 0, 4.8336, 0, 0, 0, 4.8336, -1732.07, 288.7426, 138.8139)
+cast_shadow = 0
+mesh = ExtResource("49_iev53")
+
+[node name="TreeSummer1" type="MeshInstance3D" parent="Scenery" unique_id=1040833400]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1611.014, 318.282, 177.3691)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer2" type="MeshInstance3D" parent="Scenery" unique_id=447522533]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1613.619, 319.1573, 152.5845)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="StoneMediumDec11" type="MeshInstance3D" parent="Scenery" unique_id=343351844]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1558.968, 314.168, 151.2484)
+cast_shadow = 0
+mesh = ExtResource("49_iev53")
+
+[node name="StoneMediumDec12" type="MeshInstance3D" parent="Scenery" unique_id=767061875]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1620.397, 293.0905, 151.8353)
+cast_shadow = 0
+mesh = ExtResource("49_iev53")
+
+[node name="StoneMediumDec1" type="MeshInstance3D" parent="Scenery" unique_id=1909612735]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1626.515, 292.9854, 150.2127)
+mesh = ExtResource("51_covwn")
+
+[node name="BushSummer2" type="MeshInstance3D" parent="Scenery" unique_id=87579526]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1496.118, 315.0082, 153.6559)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="BushSummer4" type="MeshInstance3D" parent="Scenery" unique_id=1112543033]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1521.836, 313.2195, 150.2985)
+cast_shadow = 0
+mesh = ExtResource("45_ed3y5")
+
+[node name="BushSummer5" type="MeshInstance3D" parent="Scenery" unique_id=889604979]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1532.64, 313.0742, 148.789)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="StoneMediumDec13" type="MeshInstance3D" parent="Scenery" unique_id=121681442]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1546.286, 312.9298, 149.4008)
+cast_shadow = 0
+mesh = ExtResource("46_hq4ab")
+
+[node name="StoneMediumDec14" type="MeshInstance3D" parent="Scenery" unique_id=181105533]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1556.94, 314.0393, 151.0446)
+cast_shadow = 0
+mesh = ExtResource("46_hq4ab")
+
+[node name="StoneMediumDec15" type="MeshInstance3D" parent="Scenery" unique_id=738759557]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1536.982, 310.0818, 179.0957)
+cast_shadow = 0
+mesh = ExtResource("48_fxhcd")
+
+[node name="StoneMediumDec16" type="MeshInstance3D" parent="Scenery" unique_id=427670343]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1509.591, 311.2505, 177.9294)
+cast_shadow = 0
+mesh = ExtResource("48_fxhcd")
+
+[node name="TreeSummer7" type="MeshInstance3D" parent="Scenery" unique_id=1697167897]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1474.54, 319.6739, 151.9045)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer8" type="MeshInstance3D" parent="Scenery" unique_id=794515309]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1489.583, 312.4134, 181.0869)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="StoneMediumDec17" type="MeshInstance3D" parent="Scenery" unique_id=1631597079]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1465.026, 317.4226, 150.1211)
+cast_shadow = 0
+mesh = ExtResource("47_x3if8")
+
+[node name="TreeSummer9" type="MeshInstance3D" parent="Scenery" unique_id=2140176460]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1107.591, 266.3646, 151.4078)
+cast_shadow = 0
+mesh = ExtResource("43_wvy2h")
+
+[node name="TreeSummer10" type="MeshInstance3D" parent="Scenery" unique_id=249084359]
+physics_interpolation_mode = 2
+transform = Transform3D(5.5584, 0, 0, 0, 5.5584, 0, 0, 0, 5.5584, -1220.933, 290.4711, 141.0899)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="StoneMediumDec18" type="MeshInstance3D" parent="Scenery" unique_id=1001642505]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1110.647, 265.7518, 151.7975)
+cast_shadow = 0
+mesh = ExtResource("46_hq4ab")
+
+[node name="StoneMediumDec19" type="MeshInstance3D" parent="Scenery" unique_id=30154567]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1101.996, 265.8974, 178.2649)
+cast_shadow = 0
+mesh = ExtResource("46_hq4ab")
+
+[node name="StoneMediumDec20" type="MeshInstance3D" parent="Scenery" unique_id=1588014862]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1089.162, 266.0666, 177.8203)
+cast_shadow = 0
+mesh = ExtResource("47_x3if8")
+
+[node name="StoneMediumDec21" type="MeshInstance3D" parent="Scenery" unique_id=1325092782]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1096.79, 266.3035, 148.2089)
+cast_shadow = 0
+mesh = ExtResource("49_iev53")
+
+[node name="TreeSummer11" type="MeshInstance3D" parent="Scenery" unique_id=1339451024]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1043.899, 266.0652, 149.3048)
+cast_shadow = 0
+mesh = ExtResource("52_gjanh")
+
+[node name="TreeSummer12" type="MeshInstance3D" parent="Scenery" unique_id=633737400]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1058.28, 265.8667, 148.3016)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer13" type="MeshInstance3D" parent="Scenery" unique_id=939987076]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1075.65, 266.4703, 152.6264)
+cast_shadow = 0
+mesh = ExtResource("43_wvy2h")
+
+[node name="TreeSummer14" type="MeshInstance3D" parent="Scenery" unique_id=1202590317]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1029.998, 267.5065, 154.196)
+cast_shadow = 0
+mesh = ExtResource("53_nt74j")
+
+[node name="StoneMediumDec22" type="MeshInstance3D" parent="Scenery" unique_id=192568994]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1063.561, 266.3829, 175.9767)
+cast_shadow = 0
+mesh = ExtResource("49_iev53")
+
+[node name="StoneLargeDec5" type="MeshInstance3D" parent="Scenery" unique_id=2092288260]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1040.8, 266.5853, 151.3045)
+cast_shadow = 0
+mesh = ExtResource("54_xoiyo")
+
+[node name="StoneLargeDec4" type="MeshInstance3D" parent="Scenery" unique_id=1663065807]
+physics_interpolation_mode = 2
+transform = Transform3D(2.583808, 1.1544851, 0, -1.1544851, 2.583808, 0, 0, 0, 2.83, -1218.044, 291.4425, 148.8701)
+cast_shadow = 0
+mesh = ExtResource("55_0q741")
+
+[node name="StoneLargeDec6" type="MeshInstance3D" parent="Scenery" unique_id=1130388654]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1052.918, 267.2994, 159.8051)
+cast_shadow = 0
+mesh = ExtResource("54_xoiyo")
+
+[node name="StoneLargeDec1" type="MeshInstance3D" parent="Scenery" unique_id=1232134041]
+physics_interpolation_mode = 2
+transform = Transform3D(0.992982, 0.023221835, 0.1159636, -0.027624458, 0.9989516, 0.036503695, -0.11499434, -0.039450943, 0.99258244, -1071.58, 266.8686, 152.9061)
+cast_shadow = 0
+mesh = ExtResource("30_agjo7")
+
+[node name="BushSummer6" type="MeshInstance3D" parent="Scenery" unique_id=1089419514]
+physics_interpolation_mode = 2
+transform = Transform3D(1.3038038, 0, 1.1522568, 0, 1.74, 0, -1.1522568, 0, 1.3038038, -1123.358, 267.1918, 153.252)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer7" type="MeshInstance3D" parent="Scenery" unique_id=1890105493]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1091.277, 266.6019, 151.3544)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="BushSummer8" type="MeshInstance3D" parent="Scenery" unique_id=940562118]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1085.637, 266.5662, 175.9721)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer9" type="MeshInstance3D" parent="Scenery" unique_id=339395983]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1107.283, 265.9898, 152.0011)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="BushSummer10" type="MeshInstance3D" parent="Scenery" unique_id=593908074]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1085.095, 266.7076, 153.5503)
+cast_shadow = 0
+mesh = ExtResource("45_ed3y5")
+
+[node name="StandingAudience4" type="MeshInstance3D" parent="Scenery" unique_id=341176966]
+physics_interpolation_mode = 2
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1485.975, 317.3004, 158.9536)
+cast_shadow = 0
+mesh = ExtResource("57_twhv1")
+
+[node name="StandingAudience3" type="MeshInstance3D" parent="Scenery" unique_id=328039628]
+physics_interpolation_mode = 2
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1469.642, 319.626, 177.0376)
+mesh = ExtResource("58_5c0du")
+
+[node name="StandingAudience8" type="MeshInstance3D" parent="Scenery" unique_id=535208341]
+physics_interpolation_mode = 2
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1507.282, 314.2317, 157.9007)
+cast_shadow = 0
+mesh = ExtResource("59_03gp0")
+
+[node name="StandingAudience6" type="MeshInstance3D" parent="Scenery" unique_id=1887004700]
+physics_interpolation_mode = 2
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1512.269, 313.8452, 157.9419)
+cast_shadow = 0
+mesh = ExtResource("60_ci840")
+
+[node name="StandingAudience5" type="MeshInstance3D" parent="Scenery" unique_id=703865087]
+physics_interpolation_mode = 2
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1083.443, 267.6547, 159.1776)
+cast_shadow = 0
+mesh = ExtResource("61_8ibnr")
+
+[node name="StandingAudience7" type="MeshInstance3D" parent="Scenery" unique_id=579433288]
+physics_interpolation_mode = 2
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1875.768, 292.2111, 159.8952)
+cast_shadow = 0
+mesh = ExtResource("60_ci840")
+
+[node name="StandingAudience9" type="MeshInstance3D" parent="Scenery" unique_id=194737952]
+physics_interpolation_mode = 2
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1879.157, 291.8585, 157.6683)
+cast_shadow = 0
+mesh = ExtResource("61_8ibnr")
+
+[node name="BillBoardMedium2" type="MeshInstance3D" parent="Scenery" unique_id=194042422]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1088.921, 266.3805, 153.9731)
+cast_shadow = 0
+mesh = ExtResource("62_spwlb")
+
+[node name="BillBoardMedium3" type="MeshInstance3D" parent="Scenery" unique_id=1888393750]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1122.23, 266.4273, 151.8852)
+cast_shadow = 0
+mesh = ExtResource("63_johw5")
+
+[node name="BillBoardMedium4" type="MeshInstance3D" parent="Scenery" unique_id=387617930]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1516.789, 312.3279, 144.8794)
+cast_shadow = 0
+mesh = ExtResource("64_cs4xb")
+
+[node name="BillBoardMedium5" type="MeshInstance3D" parent="Scenery" unique_id=1244655276]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1823.903, 290.8583, 151.0343)
+cast_shadow = 0
+mesh = ExtResource("65_2g1pn")
+
+[node name="BillBoardMedium6" type="MeshInstance3D" parent="Scenery" unique_id=1522546502]
+physics_interpolation_mode = 2
+transform = Transform3D(0.9796868, 0.20053379, 0, -0.20053379, 0.9796868, 0, 0, 0, 1, -1175.388, 271.9482, 153.4883)
+cast_shadow = 0
+mesh = ExtResource("66_7frjs")
+
+[node name="BillBoardMedium7" type="MeshInstance3D" parent="Scenery" unique_id=2025859847]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1720.172, 291.67, 155.202)
+cast_shadow = 0
+mesh = ExtResource("65_2g1pn")
+
+[node name="TreeSummer15" type="MeshInstance3D" parent="Scenery" unique_id=784728880]
+physics_interpolation_mode = 2
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -1644.252, 306.1521, 150.1767)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer16" type="MeshInstance3D" parent="Scenery" unique_id=771353336]
+physics_interpolation_mode = 2
+transform = Transform3D(1.2596856, 0, -1.5534452, 0, 2, 0, 1.5534452, 0, 1.2596856, -1646.101, 305.4592, 144.4495)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer17" type="MeshInstance3D" parent="Scenery" unique_id=591994743]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1648.652, 307.7969, 140.8251)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer18" type="MeshInstance3D" parent="Scenery" unique_id=166637228]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1645.591, 306.7168, 134.6287)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="BillBoardMedium8" type="MeshInstance3D" parent="Scenery" unique_id=2109775241]
+physics_interpolation_mode = 2
+transform = Transform3D(-0.013412237, 0, -0.99991006, 0, 1, 0, 0.99991006, 0, -0.013412237, -1646.975, 308.0647, 175.4909)
+cast_shadow = 0
+mesh = ExtResource("41_nbuma")
+
+[node name="TreeSummer19" type="MeshInstance3D" parent="Scenery" unique_id=449173648]
+physics_interpolation_mode = 2
+transform = Transform3D(1.8008069, 0, 0.8701119, 0, 2, 0, -0.8701119, 0, 1.8008069, -1645.859, 296.3214, 185.8543)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer20" type="MeshInstance3D" parent="Scenery" unique_id=1784723268]
+physics_interpolation_mode = 2
+transform = Transform3D(1.2596856, 0, -1.5534452, 0, 2, 0, 1.5534452, 0, 1.2596856, -1646.101, 298.3221, 182.0533)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer21" type="MeshInstance3D" parent="Scenery" unique_id=207538186]
+physics_interpolation_mode = 2
+transform = Transform3D(-1.8765836, 0, -0.6916902, 0, 2, 0, 0.6916902, 0, -1.8765836, -1645.559, 302.0741, 176.299)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer22" type="MeshInstance3D" parent="Scenery" unique_id=690062487]
+physics_interpolation_mode = 2
+transform = Transform3D(3.3148615, 0, 2.2386813, 0, 4, 0, -2.2386813, 0, 3.3148615, -1644.031, 286.02, 191.1783)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="BushSummer11" type="MeshInstance3D" parent="Scenery" unique_id=241334702]
+physics_interpolation_mode = 2
+transform = Transform3D(1.74, 0, 0, 0, 1.7092471, 0.32569057, 0, -0.32569057, 1.7092471, -1127.201, 265.7758, 154.3857)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer12" type="MeshInstance3D" parent="Scenery" unique_id=820125382]
+physics_interpolation_mode = 2
+transform = Transform3D(3.4857728, 0.6415381, 0, -0.6415381, 3.4857728, 0, 0, 0, 3.544317, -1216.551, 286.6294, 142.4397)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer13" type="MeshInstance3D" parent="Scenery" unique_id=356060347]
+physics_interpolation_mode = 2
+transform = Transform3D(2.8070052, 0.40589717, 0, -0.40589717, 2.8070052, 0, 0, 0, 2.8362, -1226.006, 295.0504, 181.769)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer14" type="MeshInstance3D" parent="Scenery" unique_id=1661002312]
+physics_interpolation_mode = 2
+transform = Transform3D(1.8639891, 0.26953566, 0, -0.26953566, 1.8639891, 0, 0, 0, 1.883376, -1222.618, 294.5605, 175.9908)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer15" type="MeshInstance3D" parent="Scenery" unique_id=875232102]
+physics_interpolation_mode = 2
+transform = Transform3D(1.74, 0, 0, 0, 1.74, 0, 0, 0, 1.74, -1124.311, 267.1918, 181.6405)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer16" type="MeshInstance3D" parent="Scenery" unique_id=1751501626]
+physics_interpolation_mode = 2
+transform = Transform3D(1.74, 0, 0, 0, 1.74, 0, 0, 0, 1.74, -1124.311, 267.1918, 173.2876)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer17" type="MeshInstance3D" parent="Scenery" unique_id=1139524164]
+physics_interpolation_mode = 2
+transform = Transform3D(1.3572, 0, 0, 0, 1.3572, 0, 0, 0, 1.3572, -1122.244, 267.1918, 168.2367)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer18" type="MeshInstance3D" parent="Scenery" unique_id=579039547]
+physics_interpolation_mode = 2
+transform = Transform3D(1.1606889, 0, 2.2792857, 0, 2.5578, 0, -2.2792857, 0, 1.1606889, -1121.467, 263.7001, 183.6457)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="StoneMediumDec23" type="MeshInstance3D" parent="Scenery" unique_id=121152629]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1222.179, 295.4567, 167.778)
+cast_shadow = 0
+mesh = ExtResource("47_x3if8")
+
+[node name="StoneMediumDec24" type="MeshInstance3D" parent="Scenery" unique_id=359904228]
+physics_interpolation_mode = 2
+transform = Transform3D(2.3001, 0, 0, 0, 2.3001, 0, 0, 0, 2.3001, -1221.602, 294.1922, 170.3459)
+cast_shadow = 0
+mesh = ExtResource("47_x3if8")
+
+[node name="StoneMediumDec25" type="MeshInstance3D" parent="Scenery" unique_id=602777007]
+physics_interpolation_mode = 2
+transform = Transform3D(1.3651, 0, 0, 0, 1.3651, 0, 0, 0, 1.3651, -1222.179, 294.2019, 173.0163)
+cast_shadow = 0
+mesh = ExtResource("47_x3if8")
+
+[node name="TreeSummer23" type="MeshInstance3D" parent="Scenery" unique_id=1349571410]
+physics_interpolation_mode = 2
+transform = Transform3D(2.2199225, -0.4232992, 0, 0.4232992, 2.2199225, 0, 0, 0, 2.25992, -1411.871, 353.4766, 141.0899)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer24" type="MeshInstance3D" parent="Scenery" unique_id=912046752]
+physics_interpolation_mode = 2
+transform = Transform3D(2.13728, -0.05340372, 0, 0.05340372, 2.13728, 0, 0, 0, 2.137947, -1427.421, 342.3545, 140.9853)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer25" type="MeshInstance3D" parent="Scenery" unique_id=1666602901]
+physics_interpolation_mode = 2
+transform = Transform3D(1.209803, -0.18063465, 1.7566861, -0.15939547, 2.6182427, 0.2850943, -1.755502, -0.36221457, 1.1847332, -1446.411, 331.711, 147.6282)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer26" type="MeshInstance3D" parent="Scenery" unique_id=527855204]
+physics_interpolation_mode = 2
+transform = Transform3D(2.2561476, 0.13052253, 0, -0.13052253, 2.2561476, 0, 0, 0, 2.25992, -1526.857, 311.7919, 148.9879)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer27" type="MeshInstance3D" parent="Scenery" unique_id=166599438]
+physics_interpolation_mode = 2
+transform = Transform3D(1.6433058, 0.064598806, 0, -0.064598806, 1.6433058, 0, 0, 0, 1.644575, -1540.327, 311.6966, 175.1656)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer28" type="MeshInstance3D" parent="Scenery" unique_id=394633512]
+physics_interpolation_mode = 2
+transform = Transform3D(1.6706891, -0.2478805, 0, 0.2478805, 1.6706891, 0, 0, 0, 1.688978, -1512.284, 310.6846, 178.2193)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer29" type="MeshInstance3D" parent="Scenery" unique_id=619132907]
+physics_interpolation_mode = 2
+transform = Transform3D(2.130446, 0.283949, 0, -0.17893584, 3.3807538, 0, 0, 0, 2.137947, -1553.23, 312.1064, 137.0201)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer30" type="MeshInstance3D" parent="Scenery" unique_id=620982739]
+physics_interpolation_mode = 2
+transform = Transform3D(1.1344703, 0.46295193, 1.7731969, -0.44945234, 2.5833116, -0.15165676, -1.7555033, -0.3622153, 1.1847324, -1560.516, 312.78, 147.6282)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer31" type="MeshInstance3D" parent="Scenery" unique_id=258388233]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1467.367, 319.4225, 177.3213)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer32" type="MeshInstance3D" parent="Scenery" unique_id=2048177977]
+physics_interpolation_mode = 2
+transform = Transform3D(0.12080622, 0, 0.99267614, 0, 1, 0, -0.99267614, 0, 0.12080622, -1471.259, 318.1486, 177.0079)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="BushSummer19" type="MeshInstance3D" parent="Scenery" unique_id=1930009466]
+physics_interpolation_mode = 2
+transform = Transform3D(-1.9388171, -1.4360329e-08, 1.6867948, -0.07077432, 2.567618, -0.08134869, -1.6853086, -0.107826754, -1.9371105, -1869.422, 290.8601, 152.0876)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="TreeSummer33" type="MeshInstance3D" parent="Scenery" unique_id=1875791812]
+physics_interpolation_mode = 2
+transform = Transform3D(1.29, 0, 0, 0, 1.29, 0, 0, 0, 1.29, -1858.795, 292.2404, 172.7534)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer34" type="MeshInstance3D" parent="Scenery" unique_id=937575615]
+physics_interpolation_mode = 2
+transform = Transform3D(1.41, 0, 0, 0, 1.41, 0, 0, 0, 1.41, -1852.279, 302.681, 103.0186)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer35" type="MeshInstance3D" parent="Scenery" unique_id=1478586515]
+physics_interpolation_mode = 2
+transform = Transform3D(1.491498, 0, 0, 0, 1.713228, 0, 0, 0, 1.491498, -1834.504, 302.0344, 97.5516)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer36" type="MeshInstance3D" parent="Scenery" unique_id=889516102]
+physics_interpolation_mode = 2
+transform = Transform3D(1.53, 0, 0, 0, 1.53, 0, 0, 0, 1.53, -1749.383, 289.2712, 143.7839)
+cast_shadow = 0
+mesh = ExtResource("52_gjanh")
+
+[node name="TreeSummer37" type="MeshInstance3D" parent="Scenery" unique_id=638958485]
+physics_interpolation_mode = 2
+transform = Transform3D(1.34, 0, 0, 0, 1.34, 0, 0, 0, 1.34, -1739.445, 290.3295, 149.6722)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer38" type="MeshInstance3D" parent="Scenery" unique_id=238034194]
+physics_interpolation_mode = 2
+transform = Transform3D(0.23202813, 0, -1.942592, 0, 1.9564, 0, 1.942592, 0, 0.23202813, -1797.261, 289.9629, 141.2703)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="StoneLargeDec7" type="MeshInstance3D" parent="Scenery" unique_id=1397518760]
+physics_interpolation_mode = 2
+transform = Transform3D(-2.8220742, 0.06805953, 0.20040785, 0.040036187, 2.8029723, -0.38812783, -0.20782809, -0.38420567, -2.7960851, -1336.157, 400.9885, 151.069)
+cast_shadow = 0
+mesh = ExtResource("55_0q741")
+
+[node name="BushSummer20" type="MeshInstance3D" parent="Scenery" unique_id=301704358]
+physics_interpolation_mode = 2
+transform = Transform3D(0.0929106, 0.047120057, -1.2282531, -0.045984488, 1.231028, 0.043748036, 1.2282962, 0.042522505, 0.09454515, -1708.576, 292.9395, 168.3253)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer21" type="MeshInstance3D" parent="Scenery" unique_id=1213377880]
+physics_interpolation_mode = 2
+transform = Transform3D(-1.4327143, 0.11445059, -0.60311055, 0.21059945, 1.5300614, -0.2099323, 0.5766188, -0.27445355, -1.4218642, -1692.436, 289.7299, 146.2817)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="TreeSummer39" type="MeshInstance3D" parent="Scenery" unique_id=1042954071]
+physics_interpolation_mode = 2
+transform = Transform3D(0.22042683, 0, -1.8454634, 0, 1.85858, 0, 1.8454634, 0, 0.22042683, -1711.714, 303.0718, 101.6486)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer40" type="MeshInstance3D" parent="Scenery" unique_id=183718533]
+physics_interpolation_mode = 2
+transform = Transform3D(1.331763, 0, 0, 0, 1.795757, 0, 0, 0, 1.331763, -1772.387, 290.0818, 143.6393)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer41" type="MeshInstance3D" parent="Scenery" unique_id=493301685]
+physics_interpolation_mode = 2
+transform = Transform3D(1.1988332, 0, 1.4356862, 0, 1.8704, 0, -1.4356862, 0, 1.1988332, -1841.999, 296.333, 114.6142)
+cast_shadow = 0
+mesh = ExtResource("52_gjanh")
+
+[node name="TreeSummer42" type="MeshInstance3D" parent="Scenery" unique_id=1807336111]
+physics_interpolation_mode = 2
+transform = Transform3D(1.47, 0, 0, 0, 1.47, 0, 0, 0, 1.47, -1854.369, 299.0883, 111.5753)
+cast_shadow = 0
+mesh = ExtResource("43_wvy2h")
+
+[node name="TreeSummer43" type="MeshInstance3D" parent="Scenery" unique_id=159089962]
+physics_interpolation_mode = 2
+transform = Transform3D(2.7254977, -0.24594419, 0, 0.24594419, 2.7254977, 0, 0, 0, 2.736572, -1378.684, 376.5678, 136.9421)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer44" type="MeshInstance3D" parent="Scenery" unique_id=2096660045]
+physics_interpolation_mode = 2
+transform = Transform3D(2.12411, -0.24284683, 0, 0.24284683, 2.12411, 0, 0, 0, 2.137947, -1371.219, 381.4085, 135.1438)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer45" type="MeshInstance3D" parent="Scenery" unique_id=394491096]
+physics_interpolation_mode = 2
+transform = Transform3D(2.12411, -0.24284683, 0, 0.24284683, 2.12411, 0, 0, 0, 2.137947, -1348.511, 396.8536, 178.2589)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer46" type="MeshInstance3D" parent="Scenery" unique_id=1323466012]
+physics_interpolation_mode = 2
+transform = Transform3D(2.8250654, -0.32298622, 0, 0.32298622, 2.8250654, 0, 0, 0, 2.84347, -1330.982, 400.3651, 145.2086)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer47" type="MeshInstance3D" parent="Scenery" unique_id=1243967405]
+physics_interpolation_mode = 2
+transform = Transform3D(2.12411, -0.24284683, 0, 0.24284683, 2.12411, 0, 0, 0, 2.137947, -1338.955, 397.9463, 182.0464)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer48" type="MeshInstance3D" parent="Scenery" unique_id=1430198530]
+physics_interpolation_mode = 2
+transform = Transform3D(1.2113978, -0.08053998, 1.7604291, 0.50477314, 2.5523956, -0.27130467, -1.6877623, 0.7055584, 1.1824132, -1471.572, 332.8394, 120.2769)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer49" type="MeshInstance3D" parent="Scenery" unique_id=643373457]
+physics_interpolation_mode = 2
+transform = Transform3D(-3.0426326, 0.54118323, -0.8362663, 0.4172309, 3.9102085, 0.12981467, 0.8461585, 0.017918507, -3.071072, -1454.844, 342.0055, 99.55535)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer50" type="MeshInstance3D" parent="Scenery" unique_id=1885044652]
+physics_interpolation_mode = 2
+transform = Transform3D(1.7916254, -0.39877844, 0.19690128, 0.4447408, 1.6064675, -0.79321104, -6.8768857e-09, 0.8172844, 1.6552227, -1451.041, 336.2171, 119.4273)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="BushSummer22" type="MeshInstance3D" parent="Scenery" unique_id=1922142627]
+physics_interpolation_mode = 2
+transform = Transform3D(2.5344, 0, 0, 0, 2.5321681, 0.10633805, 0, -0.10633805, 2.5321681, -1669.464, 291.7314, 172.9529)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="BushSummer23" type="MeshInstance3D" parent="Scenery" unique_id=974732969]
+physics_interpolation_mode = 2
+transform = Transform3D(2.6024487, -0.56801003, 0.041534197, 0.3927793, 3.773807, -0.16489588, -0.016494708, 0.24591021, 2.626475, -1696.818, 289.7786, 149.9891)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="BushSummer24" type="MeshInstance3D" parent="Scenery" unique_id=205180469]
+physics_interpolation_mode = 2
+transform = Transform3D(0.172468, 0.51368004, -2.0959353, 0.19825469, 2.089954, 0.5285283, 2.1488388, -0.23405044, 0.11945932, -1668.633, 290.7489, 177.5327)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer25" type="MeshInstance3D" parent="Scenery" unique_id=583813366]
+physics_interpolation_mode = 2
+transform = Transform3D(0.172468, 0.5136798, -2.0959353, 0.19825469, 2.089953, 0.5285283, 2.1488388, -0.23405033, 0.11945932, -1670.818, 291.9361, 168.5136)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer26" type="MeshInstance3D" parent="Scenery" unique_id=1944244587]
+physics_interpolation_mode = 2
+transform = Transform3D(3.1901286, -4.6380757e-09, 1.1779702, -0.038589966, 3.3171403, 0.17143326, -0.91892123, -0.13930285, 4.082244, -1671.75, 291.3801, 163.6055)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="BushSummer27" type="MeshInstance3D" parent="Scenery" unique_id=1757104795]
+physics_interpolation_mode = 2
+transform = Transform3D(-1.4327152, 0.11445059, -0.60311055, 0.21059957, 1.5300614, -0.2099323, 0.57661915, -0.27445355, -1.4218642, -1693.22, 289.82, 139.452)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer28" type="MeshInstance3D" parent="Scenery" unique_id=1218088179]
+physics_interpolation_mode = 2
+transform = Transform3D(0.39681876, -1.1149391, -1.8127333, -0.29363465, 1.7976539, -1.169945, 2.107812, 0.46032685, 0.17828451, -1439.134, 336.1284, 174.2607)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer29" type="MeshInstance3D" parent="Scenery" unique_id=223287271]
+physics_interpolation_mode = 2
+transform = Transform3D(1.79579, -1.204423, 1.2338864, 1.4722016, 1.9984397, -0.19190975, -0.89762723, 0.86808354, 2.1537569, -1438.964, 332.9235, 181.4533)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer30" type="MeshInstance3D" parent="Scenery" unique_id=1921902166]
+physics_interpolation_mode = 2
+transform = Transform3D(1.79579, -1.204423, 1.2338864, 1.4722016, 1.9984397, -0.19190975, -0.89762723, 0.86808354, 2.1537569, -1438.199, 329.5856, 190.1984)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="StoneLargeDec8" type="MeshInstance3D" parent="Scenery" unique_id=620143077]
+physics_interpolation_mode = 2
+transform = Transform3D(2.0965352, 0.61187935, 0, -0.61187935, 2.0965352, 0, 0, 0, 2.184, -1185.104, 275.7137, 162.1397)
+cast_shadow = 0
+mesh = ExtResource("55_0q741")
+
+[node name="StoneLargeDec9" type="MeshInstance3D" parent="Scenery" unique_id=867556594]
+physics_interpolation_mode = 2
+transform = Transform3D(-0.32028311, -0.75284415, 1.8351923, 0.14310817, 1.8453469, 0.7819854, -1.9784402, 0.25535643, -0.24052916, -1170.014, 272.2693, 162.6176)
+cast_shadow = 0
+mesh = ExtResource("55_0q741")
+
+[node name="BushSummer31" type="MeshInstance3D" parent="Scenery" unique_id=356340970]
+physics_interpolation_mode = 2
+transform = Transform3D(2.6848977, 0.40589726, 0.8189034, -0.38824034, 2.8070052, -0.11841471, -0.8274205, 1.5848503e-08, 2.7128224, -1221.919, 294.6703, 163.2583)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer32" type="MeshInstance3D" parent="Scenery" unique_id=1416988842]
+physics_interpolation_mode = 2
+transform = Transform3D(4.9653516, -2.8423736, 1.4426211e-08, 2.839871, 4.9609785, 0.32496455, -0.11926008, -0.20833571, 7.738193, -1371.698, 381.7522, 149.2849)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="BushSummer33" type="MeshInstance3D" parent="Scenery" unique_id=1903697785]
+physics_interpolation_mode = 2
+transform = Transform3D(-2.8887334, -2.3030975, 1.6966412, -1.9746538, 3.0547352, 1.5232346, -2.5666456, 0.24194662, -3.0814552, -1369.8, 382.6227, 173.0947)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="BushSummer34" type="MeshInstance3D" parent="Scenery" unique_id=811235438]
+physics_interpolation_mode = 2
+transform = Transform3D(3.9228275, -2.819292, 0.93431413, 2.9674616, 3.7853382, -1.0369718, -0.12461858, 1.3902241, 4.7182274, -1368.183, 378.9845, 184.7086)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="BushSummer35" type="MeshInstance3D" parent="Scenery" unique_id=1762541500]
+physics_interpolation_mode = 2
+transform = Transform3D(3.0561545, -2.303098, 0.35985407, 2.311859, 3.0547338, -0.21686952, -0.09708629, 0.24194714, 6.1635685, -1369.358, 382.7856, 165.7164)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="StoneLargeDec10" type="MeshInstance3D" parent="Scenery" unique_id=1950245821]
+physics_interpolation_mode = 2
+transform = Transform3D(2.8236525, -0.1894369, 0, 0.1894369, 2.8236525, 0, 0, 0, 2.83, -1224.086, 290.9964, 183.5877)
+cast_shadow = 0
+mesh = ExtResource("55_0q741")
+
+[node name="StoneLargeDec11" type="MeshInstance3D" parent="Scenery" unique_id=1447228912]
+physics_interpolation_mode = 2
+transform = Transform3D(2.8236525, -0.15787914, 0.10469277, 0.18943706, 2.3532655, -1.5604981, 6.852672e-08, 1.564006, 2.3585558, -1224.102, 291.2335, 188.9112)
+cast_shadow = 0
+mesh = ExtResource("55_0q741")
+
+[node name="TreeSummer51" type="MeshInstance3D" parent="Scenery" unique_id=184799003]
+physics_interpolation_mode = 2
+transform = Transform3D(1.1988332, 0, 1.4356862, 0, 1.8704, 0, -1.4356862, 0, 1.1988332, -1766.602, 288.2281, 137.5265)
+cast_shadow = 0
+mesh = ExtResource("52_gjanh")
+
+[node name="TreeSummer52" type="MeshInstance3D" parent="Scenery" unique_id=1815214079]
+physics_interpolation_mode = 2
+transform = Transform3D(2.792223, 0, 0, 0, 3.207323, 0, 0, 0, 2.792223, -1705.843, 305.7166, 94.15382)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer53" type="MeshInstance3D" parent="Scenery" unique_id=1157901683]
+physics_interpolation_mode = 2
+transform = Transform3D(1.7343, 0, 0, 0, 1.992126, 0, 0, 0, 1.7343, -1714.146, 307.5904, 95.0384)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer54" type="MeshInstance3D" parent="Scenery" unique_id=474851778]
+physics_interpolation_mode = 2
+transform = Transform3D(2.8482, 0, 0, 0, 2.8482, 0, 0, 0, 2.8482, -1756.395, 289.5567, 145.5242)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer55" type="MeshInstance3D" parent="Scenery" unique_id=935724929]
+physics_interpolation_mode = 2
+transform = Transform3D(-0.5369611, 0, 2.229448, 0, 2.2932, 0, -2.229448, 0, -0.5369611, -1826.4894, 298.07516, 107.21325)
+cast_shadow = 0
+mesh = ExtResource("43_wvy2h")
+
+[node name="TreeSummer56" type="MeshInstance3D" parent="Scenery" unique_id=1361504155]
+physics_interpolation_mode = 2
+transform = Transform3D(2.5862007, -0.14758956, -0.8823883, 0.13968292, 2.7325902, -0.047658637, 0.88367444, 8.155623e-08, 2.58997, -1389.6604, 369.80783, 150.137)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer57" type="MeshInstance3D" parent="Scenery" unique_id=369768371]
+physics_interpolation_mode = 2
+transform = Transform3D(1.1988332, 0, 1.4356862, 0, 1.8704, 0, -1.4356862, 0, 1.1988332, -1740.7963, 289.24036, 141.35423)
+cast_shadow = 0
+mesh = ExtResource("52_gjanh")
+
+[node name="TreeSummer58" type="MeshInstance3D" parent="Scenery" unique_id=377612966]
+physics_interpolation_mode = 2
+transform = Transform3D(1.7343, 0, 0, 0, 1.992126, 0, 0, 0, 1.7343, -1714.146, 307.59042, 85.80531)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="BushSummer36" type="MeshInstance3D" parent="Scenery" unique_id=1304249532]
+physics_interpolation_mode = 2
+transform = Transform3D(3.8842525, -0.5257433, 0.26052758, 0.5862378, 3.5504842, -1.5754613, -0.024618927, 1.596667, 3.589115, -1665.984, 290.19055, 182.68117)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="TreeSummer59" type="MeshInstance3D" parent="Scenery" unique_id=666714094]
+physics_interpolation_mode = 2
+transform = Transform3D(1.7343, 0, 0, 0, 1.992126, 0, 0, 0, 1.7343, -1831.8705, 294.23727, 118.795425)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer60" type="MeshInstance3D" parent="Scenery" unique_id=1143555824]
+physics_interpolation_mode = 2
+transform = Transform3D(1.1541321, -0.48447937, 1.7566873, 0.27763465, 2.603044, 0.28509438, -1.7781225, 0.091974616, 1.1847334, -1455.1965, 336.77173, 117.46518)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer61" type="MeshInstance3D" parent="Scenery" unique_id=1500493220]
+physics_interpolation_mode = 2
+transform = Transform3D(1.261708, -0.28082988, 0.13866287, 0.31319773, 1.1313151, -0.5585993, -4.842877e-09, 0.5755524, 1.1656497, -1461.5981, 334.6619, 119.93783)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="BushSummer37" type="MeshInstance3D" parent="Scenery" unique_id=1889258397]
+physics_interpolation_mode = 2
+transform = Transform3D(2.3129776, 0.57676864, 2.0811665, -0.5477259, 3.106474, -0.25218505, -2.0889978, -0.17589448, 2.370428, -1673.3713, 290.76743, 154.45627)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="TreeSummer62" type="MeshInstance3D" parent="Scenery" unique_id=804383078]
+physics_interpolation_mode = 2
+transform = Transform3D(1.7343, 0, 0, 0, 1.992126, 0, 0, 0, 1.7343, -1831.8705, 301.5169, 103.01857)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer63" type="MeshInstance3D" parent="Scenery" unique_id=1251614273]
+physics_interpolation_mode = 2
+transform = Transform3D(-0.01819446, -0.25499207, 1.8928148, -1.4230609e-07, 1.8929007, 0.25500363, -1.9099133, 0.0024290083, -0.01803166, -1761.0305, 288.39813, 136.65369)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer64" type="MeshInstance3D" parent="Scenery" unique_id=361373813]
+physics_interpolation_mode = 2
+transform = Transform3D(0.15892337, 0, -1.3305426, 0, 1.34, 0, 1.3305426, 0, 0.15892337, -1768.2511, 289.96295, 146.44724)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="TreeSummer65" type="MeshInstance3D" parent="Scenery" unique_id=1379262553]
+physics_interpolation_mode = 2
+transform = Transform3D(1.53, 0, 0, 0, 1.53, 0, 0, 0, 1.53, -1731.5065, 290.417, 110.864395)
+cast_shadow = 0
+mesh = ExtResource("52_gjanh")
+
+[node name="TreeSummer66" type="MeshInstance3D" parent="Scenery" unique_id=725090441]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1881.2421, 290.89398, 150.83974)
+cast_shadow = 0
+mesh = ExtResource("53_nt74j")
+
+[node name="TreeSummer67" type="MeshInstance3D" parent="Scenery" unique_id=7579957]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1864.4413, 291.72076, 156.23871)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="BushSummer38" type="MeshInstance3D" parent="Scenery" unique_id=2013749769]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1850.1687, 291.42712, 153.33998)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="TreeSummer68" type="MeshInstance3D" parent="Scenery" unique_id=1911435285]
+physics_interpolation_mode = 2
+transform = Transform3D(1.79968, 0, 0, 0, 2.426699, 0, 0, 0, 1.79968, -1727.5975, 290.08182, 146.96391)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="BushSummer39" type="MeshInstance3D" parent="Scenery" unique_id=623832994]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1716.3297, 291.0496, 158.01753)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer40" type="MeshInstance3D" parent="Scenery" unique_id=2097712243]
+physics_interpolation_mode = 2
+transform = Transform3D(0.27940148, -2.209282e-08, 1.9569875, -0.08211105, 1.9750912, 0.011723117, -1.9552641, -0.08294369, 0.27915543, -1874.7876, 290.86285, 151.55664)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="TreeSummer69" type="MeshInstance3D" parent="Scenery" unique_id=1217886361]
+physics_interpolation_mode = 2
+transform = Transform3D(1.41, 0, 0, 0, 1.41, 0, 0, 0, 1.41, -1839.6431, 290.88312, 151.40355)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer70" type="MeshInstance3D" parent="Scenery" unique_id=1158504513]
+physics_interpolation_mode = 2
+transform = Transform3D(-1.8765836, 0, -0.6916902, 0, 2, 0, 0.6916902, 0, -1.8765836, -1643.8644, 304.40274, 169.82156)
+cast_shadow = 0
+mesh = ExtResource("50_38ohd")
+
+[node name="BushSummer41" type="MeshInstance3D" parent="Scenery" unique_id=1769380862]
+physics_interpolation_mode = 2
+transform = Transform3D(0.7789699, 0, 1.0686195, 0, 1.3224, 0, -1.0686195, 0, 0.7789699, -1119.2048, 267.19186, 153.10022)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="BushSummer42" type="MeshInstance3D" parent="Scenery" unique_id=1585429189]
+physics_interpolation_mode = 2
+transform = Transform3D(5.5329723, 1.0183144, 0, -1.0183144, 5.5329723, 0, 0, 0, 5.6259, -1221.4601, 287.53293, 138.49898)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="TreeSummer71" type="MeshInstance3D" parent="Scenery" unique_id=1384146226]
+physics_interpolation_mode = 2
+transform = Transform3D(2.1237836, 0.49187768, 0, -0.49187768, 2.1237836, 0, 0, 0, 2.18, -1224.1194, 291.75876, 175.45882)
+cast_shadow = 0
+mesh = ExtResource("52_gjanh")
+
+[node name="BushSummer43" type="MeshInstance3D" parent="Scenery" unique_id=431976664]
+physics_interpolation_mode = 2
+transform = Transform3D(1.9049412, 0, 1.7069098, 0, 2.5578, 0, -1.7069098, 0, 1.9049412, -1122.8188, 263.569, 190.83722)
+cast_shadow = 0
+mesh = ExtResource("56_lv4j8")
+
+[node name="TreeSummer72" type="MeshInstance3D" parent="Scenery" unique_id=911529398]
+physics_interpolation_mode = 2
+transform = Transform3D(2.723453, -0.30928037, 0, 0.30928037, 2.723453, 0, 0, 0, 2.740958, -1416.3872, 349.51904, 134.86528)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer73" type="MeshInstance3D" parent="Scenery" unique_id=977938661]
+physics_interpolation_mode = 2
+transform = Transform3D(2.13728, -0.05340372, 0, 0.05340372, 2.13728, 0, 0, 0, 2.137947, -1423.514, 345.58063, 151.02498)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer74" type="MeshInstance3D" parent="Scenery" unique_id=59494348]
+physics_interpolation_mode = 2
+transform = Transform3D(2.1196291, 0.27926773, 0, -0.27926773, 2.1196291, 0, 0, 0, 2.137947, -1444.5717, 332.61157, 146.6035)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer75" type="MeshInstance3D" parent="Scenery" unique_id=1298910558]
+physics_interpolation_mode = 2
+transform = Transform3D(1.9876434, 0.7874593, 0, -0.78745896, 1.9876442, 0, 0, 0, 2.137947, -1558.5118, 313.20486, 146.6035)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="BushSummer44" type="MeshInstance3D" parent="Scenery" unique_id=1691990431]
+physics_interpolation_mode = 2
+transform = Transform3D(4.5049925, -0.007141967, -1.0980685e-09, 0.00713568, 4.5010242, 0.18902026, -0.00029966098, -0.18902002, 4.5010295, -1680.4152, 288.34747, 152.53842)
+cast_shadow = 0
+mesh = ExtResource("44_7qe5c")
+
+[node name="TreeSummer76" type="MeshInstance3D" parent="Scenery" unique_id=107874268]
+physics_interpolation_mode = 2
+transform = Transform3D(2.8250654, -0.32298622, 0, 0.32298622, 2.8250654, 0, 0, 0, 2.84347, -1330.6182, 397.18198, 184.98761)
+cast_shadow = 0
+mesh = ExtResource("42_85eq7")
+
+[node name="TreeSummer77" type="MeshInstance3D" parent="Scenery" unique_id=1935988519]
+physics_interpolation_mode = 2
+transform = Transform3D(0.88713664, 0, 1.0624079, 0, 1.384096, 0, -1.0624079, 0, 0.88713664, -1723.187, 306.4337, 92.32615)
+cast_shadow = 0
+mesh = ExtResource("52_gjanh")
+
+[node name="stadium_fence_01" type="MeshInstance3D" parent="Scenery" unique_id=901030131]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1074.711, 267.1169, 156.5147)
+cast_shadow = 0
+mesh = ExtResource("67_bsmbv")
+
+[node name="stadium_fence_02" type="MeshInstance3D" parent="Scenery" unique_id=255264506]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1060.377, 267.1169, 156.5147)
+cast_shadow = 0
+mesh = ExtResource("67_bsmbv")
+
+[node name="WreckCarMediumDec5" type="MeshInstance3D" parent="Scenery" unique_id=84411182]
+physics_interpolation_mode = 2
+transform = Transform3D(-0.55414265, 0, 0.8324216, 0, 1, 0, -0.8324215, 0, -0.5541427, -1866.987, 291.7398, 155.9305)
+cast_shadow = 0
+mesh = ExtResource("68_gjvvc")
+
+[node name="WreckCarMediumDec6" type="MeshInstance3D" parent="Scenery" unique_id=351924268]
+physics_interpolation_mode = 2
+transform = Transform3D(0.14162664, -0.090890184, 0.98573875, -0.003168616, -0.9958129, -0.091363795, 0.989915, 0.0098161325, -0.1413219, -1793.486, 293.4001, 155.4516)
+cast_shadow = 0
+mesh = ExtResource("68_gjvvc")
+
+[node name="large_steel_pipe_13" type="MeshInstance3D" parent="Scenery" unique_id=1369771374]
+physics_interpolation_mode = 2
+transform = Transform3D(0, 1, 0, 0, 0, -1, -0.9999999, 0, 0, -1816.899, 290.38287, 167.1806)
+cast_shadow = 0
+mesh = ExtResource("29_jdc4w")
+
+[node name="bg_plane_sand_mountains" type="MeshInstance3D" parent="Scenery" unique_id=2117556939]
+physics_interpolation_mode = 2
+transform = Transform3D(0, -604.557, 0, -296.78812, 0, 43.997894, -614.01874, 0, -21.266539, -1070.0332, 296.5556, -182.11023)
+cast_shadow = 0
+mesh = ExtResource("69_hj186")
+
+[node name="Collision" type="Node3D" parent="." unique_id=976730276]
+
+[node name="col" type="StaticBody3D" parent="Collision" unique_id=1962981945]
+transform = Transform3D(-6.630706e-08, 0.5489917, -0.8358278, -1.4769155e-07, 0.8358278, 0.54899174, 1, 1.5984673e-07, 2.5660155e-08, -1261.1091, 344.3436, 163.5438)
+physics_material_override = SubResource("PhysicsMaterial_7yr0w")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col" unique_id=240882439]
+transform = Transform3D(1, 0, 8.881784e-15, 0, 1, 4.101692e-15, 0, 4.1016906e-15, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_py12a")
+
+[node name="col2" type="StaticBody3D" parent="Collision" unique_id=1153881675]
+transform = Transform3D(-1.5756835e-07, -0.28296208, -0.95913106, 2.0489598e-08, 0.9591311, -0.28296205, 1, -6.423809e-08, -1.4533092e-07, -1713.721, 293.4429, 165.15952)
+physics_material_override = SubResource("PhysicsMaterial_7yr0w")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col2" unique_id=1387794178]
+transform = Transform3D(1, 7.1054274e-15, 0, 0, 1.0000001, -2.9802314e-08, 0, 9.335782e-15, 1.0000001, 0, 0, 0)
+shape = SubResource("BoxShape3D_tonfq")
+
+[node name="col3" type="StaticBody3D" parent="Collision" unique_id=988699578]
+transform = Transform3D(-1.632337e-07, -0.4439127, -0.89607006, -1.8517913e-08, 0.89607006, -0.4439127, 1, -5.5868163e-08, -1.5448916e-07, -1821.3729, 293.62097, 165.15952)
+physics_material_override = SubResource("PhysicsMaterial_7yr0w")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col3" unique_id=730217431]
+transform = Transform3D(1, 0, 1.4210855e-14, 0, 1, 8.631025e-15, 0, 8.631026e-15, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_udemg")
+
+[node name="col4" type="StaticBody3D" parent="Collision" unique_id=536064267]
+transform = Transform3D(-1, -8.742278e-08, 0, 0, 0, 1, -8.742278e-08, 1, 0, -1893.1776, 292.9808, 165.3826)
+physics_material_override = SubResource("PhysicsMaterial_qtmod")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col4" unique_id=489758679]
+shape = SubResource("BoxShape3D_qri1w")
+
+[node name="startline_frontledge" type="StaticBody3D" parent="Collision" unique_id=1780229782]
+transform = Transform3D(-0.96208704, 2.2890559e-08, 0.27274233, 0.2727423, -1.7827613e-08, 0.96208715, 2.6885056e-08, 1, 1.0908493e-08, -1887.6128, 293.46786, 165.74011)
+physics_material_override = SubResource("PhysicsMaterial_qtmod")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/startline_frontledge" unique_id=1540123711]
+transform = Transform3D(1, 0, -2.9802322e-08, -1.7763568e-15, 1, -1.7763568e-15, 2.9802322e-08, -1.7763568e-15, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_4sxlq")
+
+[node name="backCol" type="StaticBody3D" parent="Collision" unique_id=1575108242]
+transform = Transform3D(-1, -8.742278e-08, 0, 0, 0, 1, -8.742278e-08, 1, 0, -1905.2206, 296.68817, 165.3826)
+physics_material_override = SubResource("PhysicsMaterial_qtmod")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/backCol" unique_id=2071463738]
+shape = SubResource("BoxShape3D_nehci")
+
+[node name="SteelPlateLarge1" type="StaticBody3D" parent="Collision" unique_id=1859171142]
+transform = Transform3D(0.99881005, 0.048770383, -1.7988125e-08, -0.048770383, 0.99881005, -2.5809752e-09, 1.7840845e-08, 3.4551917e-09, 1, -1251.68, 340.9159, 163.57928)
+physics_material_override = SubResource("PhysicsMaterial_o4obe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/SteelPlateLarge1" unique_id=831220904]
+transform = Transform3D(0.99999994, 6.164353e-17, 0, 6.164353e-17, 0.99999994, 0, 0, 2.220446e-16, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_4v7xd")
+
+[node name="SteelPlateLarge2" type="StaticBody3D" parent="Collision" unique_id=1019658688]
+transform = Transform3D(0.89278114, -0.45049068, 0, 0.45049062, 0.8927812, 0, 0, 0, 1, -1704.0981, 297.60596, 165.19499)
+physics_material_override = SubResource("PhysicsMaterial_o4obe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/SteelPlateLarge2" unique_id=1571000018]
+shape = SubResource("BoxShape3D_dvgxh")
+
+[node name="SteelPlateLarge3" type="StaticBody3D" parent="Collision" unique_id=283289704]
+transform = Transform3D(0.8033998, 0.59544003, 0, -0.59544003, 0.8033998, 0, 0, 0, 1, -1697.2861, 296.9635, 165.19499)
+physics_material_override = SubResource("PhysicsMaterial_o4obe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/SteelPlateLarge3" unique_id=765642383]
+transform = Transform3D(0.9999999, -2.9802322e-08, 0, 2.9802322e-08, 0.9999999, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_g8xga")
+
+[node name="SteelPlateLarge4" type="StaticBody3D" parent="Collision" unique_id=609398555]
+transform = Transform3D(0.8033998, 0.59544003, 0, -0.59544003, 0.8033998, 0, 0, 0, 1, -1690.8689, 292.20728, 165.31235)
+physics_material_override = SubResource("PhysicsMaterial_o4obe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/SteelPlateLarge4" unique_id=576175465]
+transform = Transform3D(0.9999999, -2.9802322e-08, 0, 2.9802322e-08, 0.9999999, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_pq047")
+
+[node name="medium_car_wreck_01" type="StaticBody3D" parent="Collision" unique_id=1746322079]
+transform = Transform3D(0.023261787, -0.14389524, -0.98931944, -0.02124155, 0.98929274, -0.14439079, 0.9995038, 0.024373464, 0.019956155, -1177.6432, 275.49548, 164.23505)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/medium_car_wreck_01" unique_id=471809112]
+transform = Transform3D(1.0000001, 0, 0, -1.8626451e-09, 1, 1.1816155e-08, 0, -2.9394869e-09, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_pmlk8")
+
+[node name="col5" type="StaticBody3D" parent="Collision" unique_id=375381334]
+transform = Transform3D(0.9668912, 0.2551887, 0, -0.2551887, 0.9668912, 0, 0, 0, 1, -1176.3289, 274.39404, 165.5334)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col5" unique_id=508525486]
+shape = SubResource("BoxShape3D_s25ut")
+
+[node name="col6" type="StaticBody3D" parent="Collision" unique_id=1941010773]
+transform = Transform3D(0.33138373, 0.21238191, 0.91928166, -0.072023, 0.97718674, -0.19979683, -0.940743, 0, 0.33912018, -1175.3527, 274.06177, 162.40814)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col6" unique_id=253328310]
+transform = Transform3D(1, 0, 0, -7.450581e-09, 1, -1.4901161e-08, 0, -1.4901161e-08, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_pu10n")
+
+[node name="TireLarge3" type="StaticBody3D" parent="Collision" unique_id=637325617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1052.2617, 268.60995, 166.65977)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge3" unique_id=1592601504]
+shape = SubResource("BoxShape3D_ij6bj")
+
+[node name="TireLarge4" type="StaticBody3D" parent="Collision" unique_id=506092391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 268.60995, 166.65977)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge4" unique_id=933058234]
+shape = SubResource("BoxShape3D_48ucv")
+
+[node name="TireLarge5" type="StaticBody3D" parent="Collision" unique_id=1298207659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 268.60995, 164.60767)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge5" unique_id=1509954654]
+shape = SubResource("BoxShape3D_lj8ld")
+
+[node name="TireLarge6" type="StaticBody3D" parent="Collision" unique_id=607817986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1052.5792, 268.60995, 168.81335)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge6" unique_id=244686637]
+shape = SubResource("BoxShape3D_gsqdn")
+
+[node name="TireLarge7" type="StaticBody3D" parent="Collision" unique_id=1954316534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8193, 268.60995, 168.81335)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge7" unique_id=1249789682]
+shape = SubResource("BoxShape3D_estrg")
+
+[node name="TireLarge8" type="StaticBody3D" parent="Collision" unique_id=646076827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 269.5799, 166.65977)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge8" unique_id=2084558815]
+shape = SubResource("BoxShape3D_ml5vh")
+
+[node name="TireLarge9" type="StaticBody3D" parent="Collision" unique_id=1211999716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 270.5474, 166.65962)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge9" unique_id=2130713033]
+shape = SubResource("BoxShape3D_grkeh")
+
+[node name="TireLarge10" type="StaticBody3D" parent="Collision" unique_id=1830543584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 271.5133, 166.91049)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge10" unique_id=515951955]
+shape = SubResource("BoxShape3D_1qwgc")
+
+[node name="TireLarge11" type="StaticBody3D" parent="Collision" unique_id=1345204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8193, 269.57443, 168.81335)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge11" unique_id=1299182757]
+shape = SubResource("BoxShape3D_w6ovb")
+
+[node name="TireLarge12" type="StaticBody3D" parent="Collision" unique_id=55649722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8193, 270.54718, 168.81335)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge12" unique_id=659569211]
+shape = SubResource("BoxShape3D_0df48")
+
+[node name="TireLarge13" type="StaticBody3D" parent="Collision" unique_id=292889594]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 269.58398, 164.5683)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge13" unique_id=962539047]
+shape = SubResource("BoxShape3D_p3x0t")
+
+[node name="TireLarge14" type="StaticBody3D" parent="Collision" unique_id=2001417551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 270.5472, 164.3777)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge14" unique_id=813849484]
+shape = SubResource("BoxShape3D_dqtli")
+
+[node name="TireLarge15" type="StaticBody3D" parent="Collision" unique_id=1327291681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 271.50867, 164.44238)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge15" unique_id=1036220276]
+shape = SubResource("BoxShape3D_36jb6")
+
+[node name="TireLarge16" type="StaticBody3D" parent="Collision" unique_id=1732103814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1049.8829, 272.46667, 164.60767)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge16" unique_id=651427291]
+shape = SubResource("BoxShape3D_u4tur")
+
+[node name="TireLarge17" type="StaticBody3D" parent="Collision" unique_id=566029913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1050.1593, 272.47574, 166.98561)
+physics_material_override = SubResource("PhysicsMaterial_n0vv6")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/TireLarge17" unique_id=1927710286]
+shape = SubResource("BoxShape3D_sf5hm")
+
+[node name="medium_flat" type="StaticBody3D" parent="Collision" unique_id=1742659338]
+transform = Transform3D(0, 1, 0, 0, 0, 1, 1, 0, 0, -1805.4365, 290.44073, 164.20921)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/medium_flat" unique_id=1978491314]
+shape = SubResource("BoxShape3D_oebnr")
+
+[node name="medium_flat2" type="StaticBody3D" parent="Collision" unique_id=2123076202]
+transform = Transform3D(0, 1, 0, 0, 0, 1, 1, 0, 0, -1698.2952, 290.44073, 164.20921)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/medium_flat2" unique_id=603328857]
+shape = SubResource("BoxShape3D_av8d1")
+
+[node name="medium_flat3" type="StaticBody3D" parent="Collision" unique_id=671841169]
+transform = Transform3D(0, 1, 0, 0, 0, 1, 1, 0, 0, -1912.6266, 290.44073, 164.20921)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/medium_flat3" unique_id=539158642]
+shape = SubResource("BoxShape3D_qqq05")
+
+[node name="medium_flat4" type="StaticBody3D" parent="Collision" unique_id=1826716700]
+transform = Transform3D(0.042646527, 0.82340956, -0.5658427, -0.061883003, 0.56744754, 0.82108086, 0.9971718, -2.008836e-07, 0.07515472, -1394.5068, 365.46503, 164.25214)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/medium_flat4" unique_id=1808619422]
+transform = Transform3D(1, 8.501644e-10, 0, 8.019484e-09, 1, -4.4920874e-08, 0, 1.470497e-08, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_voyjc")
+
+[node name="medium_flat5" type="StaticBody3D" parent="Collision" unique_id=1337689614]
+transform = Transform3D(-0.04528761, 0.6407692, 0.76639664, -0.0600493, -0.7675427, 0.6381789, 0.9971676, -0.017119989, 0.0732379, -1256.6107, 332.7677, 162.94571)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/medium_flat5" unique_id=1378344344]
+transform = Transform3D(1, 1.8626451e-09, 0, -1.8626451e-09, 0.99999994, 1.1525117e-08, 0, -1.8742867e-08, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_8iuax")
+
+[node name="medium_flat6" type="StaticBody3D" parent="Collision" unique_id=1926028850]
+transform = Transform3D(-0.036897417, 0.99931437, -0.0030406083, -0.021618633, 0.0022437565, 0.99976367, 0.9990852, 0.036954433, 0.02152102, -1069.2454, 265.77145, 164.20616)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/medium_flat6" unique_id=1507400789]
+transform = Transform3D(0.99999994, 0, 1.8626451e-09, -3.7252903e-09, 0.99999994, -4.656613e-10, -1.8626451e-09, -1.1641532e-10, 0.99999994, 0, 0, 0)
+shape = SubResource("BoxShape3D_rjoqo")
+
+[node name="medium_flat7" type="StaticBody3D" parent="Collision" unique_id=1812429150]
+transform = Transform3D(-0.046298027, 0.99892306, -0.0030407382, -0.02163881, 0.0020403834, 0.99976367, 0.99869335, 0.046352886, 0.021521037, -963.78735, 265.99564, 168.69571)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/medium_flat7" unique_id=366320084]
+transform = Transform3D(1.0000001, 0, 1.8626451e-09, 0, 1.0000001, 1.1641532e-10, -1.8626451e-09, 2.3283064e-10, 1.0000001, 0, 0, 0)
+shape = SubResource("BoxShape3D_npu2h")
+
+[node name="StoneLargeDec4" type="StaticBody3D" parent="Collision" unique_id=1814850221]
+transform = Transform3D(0.959952, 0.28016454, 0, -0.28016454, 0.959952, 0, 0, 0, 1, -1184.5011, 276.2203, 162.1397)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/StoneLargeDec4" unique_id=235156677]
+shape = SubResource("BoxShape3D_5br5u")
+
+[node name="StoneLargeDec5" type="StaticBody3D" parent="Collision" unique_id=1473191527]
+transform = Transform3D(-0.15940034, -0.3746798, 0.9133491, 0.0712229, 0.9184029, 0.389183, -0.9846415, 0.1270873, -0.11970796, -1170.3937, 273.19974, 162.74635)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/StoneLargeDec5" unique_id=244979687]
+transform = Transform3D(1, 0, 1.4901161e-08, 0, 1, 1.21071935e-08, 1.4901161e-08, 3.9115548e-08, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_djqi3")
+
+[node name="col7" type="StaticBody3D" parent="Collision" unique_id=1469202518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1068.3142, 268.335, 174.75706)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col7" unique_id=2073599910]
+shape = SubResource("SphereShape3D_expqd")
+
+[node name="col8" type="StaticBody3D" parent="Collision" unique_id=1372365538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1068.876, 267.98715, 176.70895)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col8" unique_id=1902519837]
+shape = SubResource("SphereShape3D_m0c1v")
+
+[node name="col9" type="StaticBody3D" parent="Collision" unique_id=1352811133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1068.7598, 269.88055, 173.99037)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col9" unique_id=1211422476]
+shape = SubResource("SphereShape3D_6fs1l")
+
+[node name="col10" type="StaticBody3D" parent="Collision" unique_id=678769837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1060.0729, 268.12454, 175.93506)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col10" unique_id=705462189]
+shape = SubResource("SphereShape3D_qfynk")
+
+[node name="col11" type="StaticBody3D" parent="Collision" unique_id=727160664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1061.0177, 267.7767, 174.1371)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col11" unique_id=1906380790]
+shape = SubResource("SphereShape3D_4dcvq")
+
+[node name="col12" type="StaticBody3D" parent="Collision" unique_id=1157805682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1059.2207, 269.6701, 176.1804)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col12" unique_id=1440785756]
+shape = SubResource("SphereShape3D_fcrsl")
+
+[node name="col13" type="StaticBody3D" parent="Collision" unique_id=73577286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1220.9568, 296.2009, 146.64459)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col13" unique_id=176125967]
+shape = SubResource("SphereShape3D_qci1l")
+
+[node name="col14" type="StaticBody3D" parent="Collision" unique_id=1577680316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1223.7998, 296.39297, 141.55638)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col14" unique_id=668728241]
+shape = SubResource("SphereShape3D_yplv2")
+
+[node name="col15" type="StaticBody3D" parent="Collision" unique_id=1427161830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1216.9708, 299.21054, 147.3389)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col15" unique_id=1724566151]
+shape = SubResource("SphereShape3D_lvm16")
+
+[node name="col16" type="StaticBody3D" parent="Collision" unique_id=2028784724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1598.2577, 325.091, 166.94312)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col16" unique_id=1522258644]
+shape = SubResource("SphereShape3D_mi802")
+
+[node name="col17" type="StaticBody3D" parent="Collision" unique_id=1668211866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1596.665, 323.8627, 161.4692)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col17" unique_id=1290762021]
+shape = SubResource("SphereShape3D_pw0r7")
+
+[node name="col18" type="StaticBody3D" parent="Collision" unique_id=198920380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1596.7142, 329.41315, 169.03233)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col18" unique_id=140812508]
+shape = SubResource("SphereShape3D_i4fmt")
+
+[node name="col19" type="StaticBody3D" parent="Collision" unique_id=48383739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1594.2014, 329.3988, 144.85675)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col19" unique_id=2063097086]
+shape = SubResource("SphereShape3D_yjkm0")
+
+[node name="col20" type="StaticBody3D" parent="Collision" unique_id=612194948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1588.4276, 328.21674, 141.5283)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col20" unique_id=1425744259]
+shape = SubResource("SphereShape3D_su37v")
+
+[node name="col21" type="StaticBody3D" parent="Collision" unique_id=1396054291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1595.0884, 334.67657, 147.22583)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col21" unique_id=1604132311]
+shape = SubResource("SphereShape3D_t27bn")
+
+[node name="col22" type="StaticBody3D" parent="Collision" unique_id=937195502]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1318.589, 399.28537, 138.86728)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col22" unique_id=1636062479]
+shape = SubResource("SphereShape3D_wxajp")
+
+[node name="col23" type="StaticBody3D" parent="Collision" unique_id=1123876567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1325.0284, 399.99432, 138.2591)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col23" unique_id=1453803129]
+shape = SubResource("SphereShape3D_ek3xp")
+
+[node name="col24" type="StaticBody3D" parent="Collision" unique_id=1825095986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1315.189, 403.18866, 136.66248)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col24" unique_id=1189242145]
+shape = SubResource("SphereShape3D_0h1p1")
+
+[node name="col25" type="StaticBody3D" parent="Collision" unique_id=1091553792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1344.7698, 402.5396, 138.32745)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col25" unique_id=1980372886]
+shape = SubResource("SphereShape3D_j8lxr")
+
+[node name="col26" type="StaticBody3D" parent="Collision" unique_id=175094368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1347.4293, 400.22366, 137.49739)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col26" unique_id=1629732776]
+shape = SubResource("SphereShape3D_3w1qj")
+
+[node name="col27" type="StaticBody3D" parent="Collision" unique_id=934044864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1345.4315, 408.7347, 136.33772)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col27" unique_id=745408780]
+shape = SubResource("SphereShape3D_3ykfc")
+
+[node name="col28" type="StaticBody3D" parent="Collision" unique_id=1811089738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1176.1962, 274.12167, 166.35667)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col28" unique_id=165479868]
+shape = SubResource("SphereShape3D_u5gjq")
+
+[node name="col29" type="StaticBody3D" parent="Collision" unique_id=719145927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1174.3964, 273.56357, 162.52327)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/col29" unique_id=636268653]
+shape = SubResource("SphereShape3D_3qwio")
+
+[node name="block_medium_hilltop" type="StaticBody3D" parent="Collision" unique_id=2109865721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1386.7952, 398.0695, 163.12914)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/block_medium_hilltop" unique_id=361035472]
+shape = SubResource("ConcavePolygonShape3D_j35t4")
+
+[node name="block_medium_hilltop_peak" type="StaticBody3D" parent="Collision" unique_id=504538380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1700.8375, 284.51056, 163.38618)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/block_medium_hilltop_peak" unique_id=1391255548]
+shape = SubResource("ConcavePolygonShape3D_8bnq5")
+
+[node name="block_medium_hill_round" type="StaticBody3D" parent="Collision" unique_id=853520496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1645.9968, 308.92856, 163.38618)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/block_medium_hill_round" unique_id=835555611]
+shape = SubResource("ConcavePolygonShape3D_jal2o")
+
+[node name="block_medium_uphill_turn" type="StaticBody3D" parent="Collision" unique_id=1732991434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1539.5234, 309.11887, 163.50412)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/block_medium_uphill_turn" unique_id=122705323]
+shape = SubResource("ConcavePolygonShape3D_4f754")
+
+[node name="block_medium_uphill_turn2" type="StaticBody3D" parent="Collision" unique_id=1631568196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1122.4802, 263.60565, 162.3196)
+physics_material_override = SubResource("PhysicsMaterial_j6vfe")
+
+[node name="Shape" type="CollisionShape3D" parent="Collision/block_medium_uphill_turn2" unique_id=1556756425]
+shape = SubResource("ConcavePolygonShape3D_4mhfq")
+
+[node name="Triggers" type="Node3D" parent="." unique_id=1745069869]
+
+[node name="LargeExplosionTrigger" type="Marker3D" parent="Triggers" unique_id=1733258679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1490.0479, 317.23648, 166.02501)
+script = ExtResource("70_m8yvc")
+back_after = 0.0
+
+[node name="LargeExplosionTrigger2" type="Marker3D" parent="Triggers" unique_id=272081778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1490.5083, 317.23648, 163.56773)
+script = ExtResource("70_m8yvc")
+back_after = 0.0
+
+[node name="LargeExplosionTrigger3" type="Marker3D" parent="Triggers" unique_id=1997495579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1491.0085, 317.23648, 160.89986)
+script = ExtResource("70_m8yvc")
+back_after = 0.0
+
+[node name="LargeExplosionTrigger4" type="Marker3D" parent="Triggers" unique_id=812436095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1129.3701, 268.7231, 159.81343)
+script = ExtResource("70_m8yvc")
+back_after = 0.0
+
+[node name="LargeExplosionTrigger5" type="Marker3D" parent="Triggers" unique_id=1183077985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1127.5481, 269.1172, 162.85204)
+script = ExtResource("70_m8yvc")
+back_after = 0.0
+
+[node name="LargeExplosionTrigger6" type="Marker3D" parent="Triggers" unique_id=1521260938]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1128.7234, 269.05817, 161.73537)
+script = ExtResource("70_m8yvc")
+back_after = 0.0
+
+[node name="LargeExplosionTrigger7" type="Marker3D" parent="Triggers" unique_id=2130059128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1128.3148, 271.15906, 162.36589)
+script = ExtResource("70_m8yvc")
+back_after = 0.0
+
+[node name="LargeExplosionTrigger8" type="Marker3D" parent="Triggers" unique_id=103717129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1129.8252, 268.93124, 164.65236)
+script = ExtResource("70_m8yvc")
+back_after = 0.0
+
+[node name="LargeExplosionTrigger9" type="Marker3D" parent="Triggers" unique_id=968553618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1176.3276, 276.2409, 164.05412)
+script = ExtResource("70_m8yvc")
+radius = 3.0
+comes_back = true
+
+[node name="LargeExplosionTrigger10" type="Marker3D" parent="Triggers" unique_id=1241168413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1121.9121, 268.95538, 165.14987)
+script = ExtResource("70_m8yvc")
+back_after = 0.0
+
+[node name="LargeExplosionTrigger11" type="Marker3D" parent="Triggers" unique_id=909938529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1121.0785, 268.8036, 160.94699)
+script = ExtResource("70_m8yvc")
+back_after = 0.0
+
+[node name="LargeExplosionTrigger12" type="Marker3D" parent="Triggers" unique_id=1696285162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1123.8972, 268.85904, 162.53584)
+script = ExtResource("70_m8yvc")
+back_after = 0.0
+
+[node name="CameraSpots" type="Node3D" parent="." unique_id=1384583818]
+
+[node name="Spot" type="Marker3D" parent="CameraSpots" unique_id=854135553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1283.8044, 288.31607, 178.4454)
+script = ExtResource("71_j5srl")
+
+[node name="Spot2" type="Marker3D" parent="CameraSpots" unique_id=782143579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1508.4678, 339.22244, 178.4454)
+script = ExtResource("71_j5srl")
+radius = 20.0
+power = 0.5

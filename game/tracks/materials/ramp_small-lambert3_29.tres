@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit.gdshader" id="1_hx0ee"]
+[ext_resource type="Texture2D" path="res://assets/textures/ramp_small.png" id="2_3wj3t"]
+
+[resource]
+resource_name = "ramp_small-lambert3"
+render_priority = 0
+shader = ExtResource("1_hx0ee")
+shader_parameter/albedo_tex = ExtResource("2_3wj3t")
+shader_parameter/tint = Vector4(1, 1, 1, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

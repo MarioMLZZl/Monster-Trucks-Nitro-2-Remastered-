@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit_cutout.gdshader" id="1_df1v4"]
+[ext_resource type="Texture2D" path="res://assets/textures/Stadium_audience_4_1.png" id="2_1flle"]
+
+[resource]
+resource_name = "stadium_audience_4_1"
+render_priority = 0
+shader = ExtResource("1_df1v4")
+shader_parameter/albedo_tex = ExtResource("2_1flle")
+shader_parameter/tint = Vector4(1, 1, 1, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)
+shader_parameter/cutoff = 0.5

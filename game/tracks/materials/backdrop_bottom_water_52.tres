@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/water.gdshader" id="1_1xjvf"]
+[ext_resource type="Texture2D" path="res://assets/textures/water_tile.png" id="2_mmjl3"]
+
+[resource]
+resource_name = "backdrop_bottom_water"
+render_priority = 0
+shader = ExtResource("1_1xjvf")
+shader_parameter/albedo_tex = ExtResource("2_mmjl3")
+shader_parameter/uv_st = Vector4(10, 4, 0, 0)
+shader_parameter/deep = null
+shader_parameter/sky = null

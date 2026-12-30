@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit_transparent.gdshader" id="1_beg00"]
+[ext_resource type="Texture2D" path="res://assets/textures/summer_tree_03.png" id="2_gb7t6"]
+
+[resource]
+resource_name = "summer_tree_03"
+render_priority = 0
+shader = ExtResource("1_beg00")
+shader_parameter/albedo_tex = ExtResource("2_gb7t6")
+shader_parameter/tint = Vector4(0.5854991, 0.6313869, 0.5092573, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit.gdshader" id="1_v34gh"]
+[ext_resource type="Texture2D" path="res://assets/textures/Medium_steel_pipe_1.png" id="2_8of66"]
+
+[resource]
+resource_name = "medium_steel_pipe_01-lambert10"
+render_priority = 0
+shader = ExtResource("1_v34gh")
+shader_parameter/albedo_tex = ExtResource("2_8of66")
+shader_parameter/tint = Vector4(0.7481752, 0.7481752, 0.7481752, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

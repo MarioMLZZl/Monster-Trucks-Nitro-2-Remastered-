@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit.gdshader" id="1_i2okh"]
+[ext_resource type="Texture2D" path="res://assets/textures/billboard_large_diff_advl_02.png" id="2_dkost"]
+
+[resource]
+resource_name = "billboard_large_diff_10"
+render_priority = 0
+shader = ExtResource("1_i2okh")
+shader_parameter/albedo_tex = ExtResource("2_dkost")
+shader_parameter/tint = Vector4(1, 1, 1, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

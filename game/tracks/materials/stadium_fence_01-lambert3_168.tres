@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit_transparent.gdshader" id="1_d8rsw"]
+[ext_resource type="Texture2D" path="res://assets/textures/Stadium_fence_1.png" id="2_3r4we"]
+
+[resource]
+resource_name = "stadium_fence_01-lambert3"
+render_priority = 0
+shader = ExtResource("1_d8rsw")
+shader_parameter/albedo_tex = ExtResource("2_3r4we")
+shader_parameter/tint = Vector4(0.5534776, 0.5574002, 0.5765347, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0.366911, 0.3692982, 0.3693922, 0)

@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit_cutout.gdshader" id="1_1nthv"]
+[ext_resource type="Texture2D" path="res://assets/textures/pipe_HI.png" id="2_ffee6"]
+
+[resource]
+resource_name = "pipe_hi"
+render_priority = 0
+shader = ExtResource("1_1nthv")
+shader_parameter/albedo_tex = ExtResource("2_ffee6")
+shader_parameter/tint = Vector4(0.5956289, 0.59931, 0.5994551, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0.08589143, 0.08587642, 0.08589832, 0)
+shader_parameter/cutoff = 0.217

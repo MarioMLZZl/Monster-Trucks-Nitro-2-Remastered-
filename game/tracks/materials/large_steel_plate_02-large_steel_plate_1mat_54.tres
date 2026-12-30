@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit.gdshader" id="1_wy15u"]
+[ext_resource type="Texture2D" path="res://assets/textures/Large_steel_plate_2.png" id="2_dxy7h"]
+
+[resource]
+resource_name = "large_steel_plate_02-large_steel_plate_1mat"
+render_priority = 0
+shader = ExtResource("1_wy15u")
+shader_parameter/albedo_tex = ExtResource("2_dxy7h")
+shader_parameter/tint = Vector4(1, 1, 1, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

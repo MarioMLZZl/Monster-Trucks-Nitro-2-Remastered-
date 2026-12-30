@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/baked.gdshader" id="1_i7xos"]
+[ext_resource type="Texture2D" path="res://assets/textures/large_tire_03_diff.png" id="2_l6x4b"]
+
+[resource]
+resource_name = "large_tire_03-lambert4"
+render_priority = 0
+shader = ExtResource("1_i7xos")
+shader_parameter/albedo_tex = ExtResource("2_l6x4b")
+shader_parameter/tint = Vector4(0.4819937, 0.485032, 0.4851518, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)

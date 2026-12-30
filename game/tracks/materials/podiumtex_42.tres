@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit_cutout.gdshader" id="1_g5kot"]
+[ext_resource type="Texture2D" path="res://assets/textures/podiumtex.png" id="2_onx7t"]
+
+[resource]
+resource_name = "podiumtex"
+render_priority = 0
+shader = ExtResource("1_g5kot")
+shader_parameter/albedo_tex = ExtResource("2_onx7t")
+shader_parameter/tint = Vector4(0.5602382, 0.567315, 0.5674939, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0.5185724, 0.5185114, 0.5186005, 0)
+shader_parameter/cutoff = 0.5189

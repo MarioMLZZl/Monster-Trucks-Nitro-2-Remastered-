@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit.gdshader" id="1_r3kch"]
+[ext_resource type="Texture2D" path="res://assets/textures/path_stone.png" id="2_if2rd"]
+
+[resource]
+resource_name = "path_stone"
+render_priority = 0
+shader = ExtResource("1_r3kch")
+shader_parameter/albedo_tex = ExtResource("2_if2rd")
+shader_parameter/tint = Vector4(1, 1, 1, 1)
+shader_parameter/uv_st = Vector4(1.25, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

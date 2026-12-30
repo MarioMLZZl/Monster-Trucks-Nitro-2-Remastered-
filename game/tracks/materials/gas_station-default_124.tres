@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit.gdshader" id="1_5u38h"]
+[ext_resource type="Texture2D" path="res://assets/textures/gas_station1.png" id="2_245l1"]
+
+[resource]
+resource_name = "gas_station-default"
+render_priority = 0
+shader = ExtResource("1_5u38h")
+shader_parameter/albedo_tex = ExtResource("2_245l1")
+shader_parameter/tint = Vector4(0.7843137, 0.7843137, 0.7843137, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit_cutout.gdshader" id="1_tyils"]
+[ext_resource type="Texture2D" path="res://assets/textures/audience_billboard.png" id="2_lk2lx"]
+
+[resource]
+resource_name = "stadium_audience_01-default"
+render_priority = 0
+shader = ExtResource("1_tyils")
+shader_parameter/albedo_tex = ExtResource("2_lk2lx")
+shader_parameter/tint = Vector4(0.518505, 0.5217499, 0.5218777, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0.3322538, 0.3322126, 0.3322728, 0)
+shader_parameter/cutoff = 0.5

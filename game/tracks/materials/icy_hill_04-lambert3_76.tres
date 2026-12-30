@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit.gdshader" id="1_c84yh"]
+[ext_resource type="Texture2D" path="res://assets/textures/icy_hill_04.png" id="2_qaekh"]
+
+[resource]
+resource_name = "icy_hill_04-lambert3"
+render_priority = 0
+shader = ExtResource("1_c84yh")
+shader_parameter/albedo_tex = ExtResource("2_qaekh")
+shader_parameter/tint = Vector4(0.7554744, 0.9699995, 1, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

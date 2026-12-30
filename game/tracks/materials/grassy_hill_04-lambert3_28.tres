@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/lit.gdshader" id="1_ny28h"]
+[ext_resource type="Texture2D" path="res://assets/textures/grassy_hill_04.png" id="2_nf7a7"]
+
+[resource]
+resource_name = "grassy_hill_04-lambert3"
+render_priority = 0
+shader = ExtResource("1_ny28h")
+shader_parameter/albedo_tex = ExtResource("2_nf7a7")
+shader_parameter/tint = Vector4(1, 0.7783147, 0.7627738, 1)
+shader_parameter/uv_st = Vector4(1, 1, 0, 0)
+shader_parameter/emit = Vector4(0, 0, 0, 0)

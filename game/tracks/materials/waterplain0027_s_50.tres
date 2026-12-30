@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/water.gdshader" id="1_wkgyo"]
+[ext_resource type="Texture2D" path="res://assets/textures/water_tile.png" id="2_1noff"]
+
+[resource]
+resource_name = "waterplain0027_s"
+render_priority = 0
+shader = ExtResource("1_wkgyo")
+shader_parameter/albedo_tex = ExtResource("2_1noff")
+shader_parameter/uv_st = Vector4(4, 4, 0, 0)
+shader_parameter/deep = null
+shader_parameter/sky = null
