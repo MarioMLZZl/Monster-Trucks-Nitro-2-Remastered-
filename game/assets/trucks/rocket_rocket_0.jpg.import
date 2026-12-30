@@ -3,9 +3,11 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://7faxe7e7f3h7"
-path="res://.godot/imported/rocket_rocket_0.jpg-8d882801b6fcfe3cf242406ed2bf5cd4.ctex"
+path.s3tc="res://.godot/imported/rocket_rocket_0.jpg-8d882801b6fcfe3cf242406ed2bf5cd4.s3tc.ctex"
+path.etc2="res://.godot/imported/rocket_rocket_0.jpg-8d882801b6fcfe3cf242406ed2bf5cd4.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "a9630acd5242d95c08ceacd08ee59b9b"
@@ -14,11 +16,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/trucks/rocket_rocket_0.jpg"
-dest_files=["res://.godot/imported/rocket_rocket_0.jpg-8d882801b6fcfe3cf242406ed2bf5cd4.ctex"]
+dest_files=["res://.godot/imported/rocket_rocket_0.jpg-8d882801b6fcfe3cf242406ed2bf5cd4.s3tc.ctex", "res://.godot/imported/rocket_rocket_0.jpg-8d882801b6fcfe3cf242406ed2bf5cd4.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

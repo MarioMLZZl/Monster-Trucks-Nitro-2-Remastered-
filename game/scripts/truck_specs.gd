@@ -90,7 +90,7 @@ const MAC := {
 
 const FORMULA := {
 	name = "Formula",
-	model = "res://assets/trucks/formula_truck.obj",
+	model = "res://assets/trucks/formula_truck.glb",
 	sounds = "EngineTruck1", nitro_sound = "NitroUseTruck1Mario",
 	mass = 0.15, angular_damp = 4.0,
 	boxes = [ # position, size

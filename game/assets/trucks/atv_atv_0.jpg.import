@@ -3,9 +3,11 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://djhi847dqgcna"
-path="res://.godot/imported/atv_atv_0.jpg-cbaa1ac80113f878744deddc65044dea.ctex"
+path.s3tc="res://.godot/imported/atv_atv_0.jpg-cbaa1ac80113f878744deddc65044dea.s3tc.ctex"
+path.etc2="res://.godot/imported/atv_atv_0.jpg-cbaa1ac80113f878744deddc65044dea.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "654401c9a7a0b11f65c6f0b8591352cb"
@@ -14,11 +16,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/trucks/atv_atv_0.jpg"
-dest_files=["res://.godot/imported/atv_atv_0.jpg-cbaa1ac80113f878744deddc65044dea.ctex"]
+dest_files=["res://.godot/imported/atv_atv_0.jpg-cbaa1ac80113f878744deddc65044dea.s3tc.ctex", "res://.godot/imported/atv_atv_0.jpg-cbaa1ac80113f878744deddc65044dea.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

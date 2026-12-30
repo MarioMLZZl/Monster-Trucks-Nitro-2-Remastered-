@@ -3,9 +3,11 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ccbqk32hms55p"
-path="res://.godot/imported/mac_mac_0.jpg-8fea60f098a427ee0ce992cc58c8ce55.ctex"
+path.s3tc="res://.godot/imported/mac_mac_0.jpg-8fea60f098a427ee0ce992cc58c8ce55.s3tc.ctex"
+path.etc2="res://.godot/imported/mac_mac_0.jpg-8fea60f098a427ee0ce992cc58c8ce55.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "3b419fecf2cab56fa7711259fd81b98b"
@@ -14,11 +16,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/trucks/mac_mac_0.jpg"
-dest_files=["res://.godot/imported/mac_mac_0.jpg-8fea60f098a427ee0ce992cc58c8ce55.ctex"]
+dest_files=["res://.godot/imported/mac_mac_0.jpg-8fea60f098a427ee0ce992cc58c8ce55.s3tc.ctex", "res://.godot/imported/mac_mac_0.jpg-8fea60f098a427ee0ce992cc58c8ce55.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

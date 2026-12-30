@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ctt4qy1a17s7g"
-path="res://.godot/imported/card_ProClearCutting.jpg-ffa78b14a5689d23765cbc728ac1e370.ctex"
+path.s3tc="res://.godot/imported/card_ProClearCutting.jpg-ffa78b14a5689d23765cbc728ac1e370.s3tc.ctex"
+path.etc2="res://.godot/imported/card_ProClearCutting.jpg-ffa78b14a5689d23765cbc728ac1e370.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/ui/card_ProClearCutting.jpg"
-dest_files=["res://.godot/imported/card_ProClearCutting.jpg-ffa78b14a5689d23765cbc728ac1e370.ctex"]
+dest_files=["res://.godot/imported/card_ProClearCutting.jpg-ffa78b14a5689d23765cbc728ac1e370.s3tc.ctex", "res://.godot/imported/card_ProClearCutting.jpg-ffa78b14a5689d23765cbc728ac1e370.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
